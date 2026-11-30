@@ -8,22 +8,22 @@ import { setCurrentPath } from "../../shared/services/dynamic-meta.ts";
 const themes = [
   {
     value: "simple-purple",
-    image: "/main/assets/images/pages/configuration/purple.webp",
+    image: "/assets/main/images/pages/configuration/purple.webp",
     label: "main.settings.sub-windows.visual.content.themes.options.purple"
   },
   {
     value: "simple-green",
-    image: "/main/assets/images/pages/configuration/green.webp",
+    image: "/assets/main/images/pages/configuration/green.webp",
     label: "main.settings.sub-windows.visual.content.themes.options.green"
   },
   {
     value: "simple-dark",
-    image: "/main/assets/images/pages/configuration/dark.webp",
+    image: "/assets/main/images/pages/configuration/dark.webp",
     label: "main.settings.sub-windows.visual.content.themes.options.dark"
   },
   {
     value: "omori-darkspace",
-    image: "/main/assets/images/pages/configuration/omori.webp",
+    image: "/assets/main/images/pages/configuration/omori.webp",
     label: "main.settings.sub-windows.visual.content.themes.options.darkspace",
     unlocked: () => isUnlocked("oyasumi")
   }
@@ -32,17 +32,17 @@ const themes = [
 const background = [
   {
     value: "none",
-    image: "/main/assets/images/pages/configuration/empty.png",
+    image: "/assets/main/images/pages/configuration/empty.png",
     label: "main.settings.sub-windows.visual.content.background.options.empty"
   },
   {
     value: "css",
-    image: "/main/assets/images/pages/configuration/checkboard.png",
+    image: "/assets/main/images/pages/configuration/checkboard.png",
     label: "main.settings.sub-windows.visual.content.background.options.checkboard"
   },
   {
     value: "webgl",
-    image: "/main/assets/images/pages/configuration/liquify.png",
+    image: "/assets/main/images/pages/configuration/liquify.png",
     label: "main.settings.sub-windows.visual.content.background.options.liquify"
   }
 ];
@@ -50,12 +50,12 @@ const background = [
 const sidebar = [
   {
     value: "left",
-    image: "/main/assets/images/pages/configuration/purple.webp",
+    image: "/assets/main/images/pages/configuration/purple.webp",
     label: "main.settings.sub-windows.visual.content.sidebar.options.left"
   },
   {
     value: "right",
-    image: "/main/assets/images/pages/configuration/right.png",
+    image: "/assets/main/images/pages/configuration/right.png",
     label: "main.settings.sub-windows.visual.content.sidebar.options.right"
   }
 ];

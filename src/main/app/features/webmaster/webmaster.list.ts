@@ -1,11 +1,11 @@
-const _imgIcon = (x: string) => `/main/assets/images/pages/webmaster/icons/${x}.svg`;
+const _imgIcon = (x: string) => `/assets/main/images/pages/webmaster/icons/${x}.svg`;
 
 function _createCover(name: string, category: string, preview: boolean) {
   if (!preview) {
-    return `/main/assets/images/pages/webmaster/covers/${category}/${name}.webp`;
+    return `/assets/main/images/pages/webmaster/covers/${category}/${name}.webp`;
   }
   else {
-    return `/main/assets/images/pages/webmaster/covers/${category}/preview_${name}.webp`;
+    return `/assets/main/images/pages/webmaster/covers/${category}/preview_${name}.webp`;
   }
 }
 

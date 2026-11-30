@@ -38,5 +38,5 @@ export function setCurrentPath(path: m.Route, icon: string) {
 
   document.title = (translation[language][current] ?? "Website") + " - Timmy";
   document.documentElement.lang = language;
-  changePageIcon(`/main/assets/images/icons/utils/${icon}.png`);
+  changePageIcon(`/assets/main/images/icons/utils/${icon}.png`);
 }

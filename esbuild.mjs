@@ -10,7 +10,7 @@ const mainOptions = {
   plugins: [glsl({ minify: true })],
   bundle: true,
   minify: true,
-  external: ["/main/assets/*"]
+  external: ["/assets/*"]
 };
 
 const libraryOptions = {
@@ -18,7 +18,7 @@ const libraryOptions = {
   outdir: "public/library/dist",
   bundle: true,
   minify: true,
-  external: ["/library/assets/*"]
+  external: ["/assets/*"]
 };
 
 if (isWatch) {

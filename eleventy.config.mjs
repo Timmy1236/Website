@@ -117,12 +117,6 @@ export default async function (eleventyConfig) {
     return new Date(date).toISOString().split("T")[0];
   });
 
-  // Copiar carpeta assets a la carpeta de salida
-  // -------------------------------------------
-  eleventyConfig.addPassthroughCopy({
-    "src/library/eleventy/assets": "assets"
-  });
-
   eleventyConfig.addFilter("uniqueTags", (posts) => {
     const allTags = posts.flatMap(post => post.data.tags || []);
     return [...new Set(allTags)];

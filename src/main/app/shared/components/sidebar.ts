@@ -11,7 +11,7 @@ function navBtn(label: string, external: boolean, path: string, img: string | nu
 
   return m("button.button.button-sidebar", attrs, [
     m("img", {
-      src: img ? `/main/assets/images/icons/utils/${img}.png` : "/main/assets/images/icons/utils/no-icon.png",
+      src: img ? `/assets/main/images/icons/utils/${img}.png` : "/assets/main/images/icons/utils/no-icon.png",
       alt: "",
       width: "16px", height: "16px"
     }),
