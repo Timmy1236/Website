@@ -2,39 +2,39 @@
 	"achievements": {
 		"list": {
 			"404": {
-				"desc": "How did you get here?",
+				"desc": "¿Como llegastes hasta acá?",
 				"name": "Error 404"
 			},
 			"explorer": {
-				"desc": "Visit the other websites listed in the “Links” section on the button wall",
-				"name": "Explorer"
+				"desc": "Visita las demás paginas webs que hay en la sección 'Links'",
+				"name": "Explorador"
 			},
 			"math": {
-				"desc": "Every time you visit my page, a random number between 0 and 100 is generated. You need to get the number 100 to unlock this achievement. Good luck.",
+				"desc": "Cada vez que entras se genera un numero aleatorio de 0 hasta 100, necesitas que salga el numero 100 para desbloquear este logro, buena suerte.",
 				"name": "Math.random()"
 			},
 			"owner": {
-				"desc": "YOU DID IT, YOU FOUND ME ONLINE, YOU MET ME, WOOOOOOOOO",
+				"desc": "LO HICISTES, ME ENCONTRASTES CONECTADO, ME CONOCISTES, WOOOOOOOOO",
 				"name": "MET THE OWNER"
 			},
 			"oyasumi": {
-				"desc": "These are not hours to be on this page.",
-				"name": "Good night"
+				"desc": "No son horas para estar en esta pagina.",
+				"name": "Buenas noches"
 			},
 			"welcome": {
-				"desc": "Of all the pages you could have gone to, and you decide on this one. Because?",
-				"name": "Welcome"
+				"desc": "De todas las paginas que podrías haber ido, y decides por esta. ¿Por que?",
+				"name": "Bienvenido"
 			}
 		},
 		"secretDescription": "Shhh...",
-		"secretName": "Secret achievement",
-		"title": "Achievements"
+		"secretName": "Logro secreto",
+		"title": "Logros"
 	},
 	"main": {
 		"404": {
 			"windows": {
 				"error": {
-					"description": "... How did you get here in the first place?",
+					"description": "... ¿Como has llegado aquí en primer lugar?",
 					"title": "ERROR 404"
 				}
 			}
@@ -43,37 +43,37 @@
 			"windows": {
 				"form": {
 					"content": {
-						"labelContact": "Contact (optional)",
-						"labelMessage": "Message",
-						"labelUsername": "Username *",
-						"placeholderContact": "Email, social media, or website.",
-						"placeholderMessage": "Write your message, feedback, anger, frustration, or insults.",
-						"sending": "Sending...",
-						"submit": "Send"
+						"labelContact": "Contacto (opcional)",
+						"labelMessage": "Mensaje *",
+						"labelUsername": "Nombre de usuario *",
+						"placeholderContact": "Correo, red social o pagina web.",
+						"placeholderMessage": "Escribe tu mensaje, feedback, enojo, frustración o insultos.",
+						"sending": "Enviando...",
+						"submit": "Enviar"
 					},
-					"title": "Send a message"
+					"title": "Enviar mensaje"
 				},
 				"socials": {
 					"content": {
-						"description": "If you want to contact me directly, I currently have only [b]three options[/b]; one of them is to use the direct message form, and the others are...[br][/br][br][/br]",
-						"discord": "[br][/br][b]By discord[/b]",
-						"email": "[b]By e-mail[/b]"
+						"description": "Si quieres comunicarte conmigo de forma directa, solamente cuento con [b]tres opciones[/b] actualmente, una de ellas es usar el formulario de mensajes directos, las otras son...[br][/br][br][/br]",
+						"discord": "[br][/br][b]Por discord[/b]",
+						"email": "[b]Por correo[/b]"
 					},
-					"title": "Contact"
+					"title": "Contacto"
 				}
 			}
 		},
 		"home": {
 			"windows": {
 				"latestBlog": {
-					"title": "Latest blog"
+					"title": "Ultimo Blog"
 				},
 				"latestChangelog": {
-					"title": "Latest change log"
+					"title": "Ultimo Changelog"
 				},
 				"welcome": {
-					"description": "[dataset=sound-click:hi]:wave:[/dataset] [rainbow]Welcom[i]EeEeE!...[/i][/rainbow] Thank you for visiting my personal corner of the internet, but right now the site is in a state of endless development. Don't be surprised to see: unfinished sections, errors in certain features, inconsistencies, genetic mutations, anomalies, etc. If this isn't your first time here, remember to clear your [url=https://www.refreshyourcache.com/en/cache/]browser's cache[/url] to see the latest version of the site.",
-					"title": "Welcome!"
+					"description": "[dataset=sound-click:hi]:wave:[/dataset] [rainbow]¡Bienvenid[i]oOoOo!...[/i][/rainbow] Gracias por visitar a mi rincón personal del internet, pero ahora mismo la pagina se encuentra en un estado de desarrollo infinito. No te sorprendas al ver: secciones sin terminar, errores en ciertas funciones, inconsistencia, mutaciones genéticas, anomalías, etc. Si no es la primera vez que estas aquí, recuerda en refrescar el [url=https://www.refreshyourcache.com/en/cache/]cache de tu navegador[/url] para tener la ultima versión de la pagina.",
+					"title": "Bienvenido!"
 				}
 			}
 		},
@@ -81,49 +81,49 @@
 			"windows": {
 				"button-wall": {
 					"content": {
-						"likes": "Cool Sites",
-						"myButton": "... Me",
-						"neighbors": "Nekoweb Followers",
+						"likes": "Sitios Geniales",
+						"myButton": "... Yo",
+						"neighbors": "Nekoweb Seguidores",
 						"notes": {
-							"chantu": "The first person I met when I switched from GitHub Pages to Nekoweb, so friendly!",
-							"dimden": "It's dimden, the creator of nekoweb, duh.",
-							"jbc": "Nekobox genuinely helped me a lot to get at least a decent sitebox. It's weird that isn't a native nekoweb feature. I already struggle with the CSS on my own website and these people expect me to build one blindly???",
-							"loyaltyfreakmusic": "If it wasn't for this page, I wouldn't have found copyright-free music for my site.",
-							"nyani58": "WHERE THE HELL AM I???",
-							"slowslushie": "A banner stretching across both the sidebar and the main content area, a sidebar on the left with buttons to switch pages... main content on the right... My website is completely original and definitely not copied from anyone!"
+							"chantu": "La primera persona que conocí al pasarme de github pages a nekoweb, super amable!",
+							"dimden": "Es dimden, el creador de nekoweb, duh.",
+							"jbc": "Nekobox realmente me ayudo demasiado para tener un sitebox al menos decente, me parece extraño que eso no sea una función nativa en nekoweb, tengo problemas con el css de mi propia pagina y estos quieren que lo haga a ciegas???",
+							"loyaltyfreakmusic": "Si no fuera por esta página, no hubiera encontrado música sin copyright para mi sitio.",
+							"nyani58": "¿¿¿DONDE MIERDA ESTOY???",
+							"slowslushie": "Banner por encima, el sidebar a la izquierda, el contenido a la derecha... El contenido principal a la derecha... ¡Mi pagina es original y no se lo robe a nadie!"
 						}
 					},
-					"title": "Button Wall"
+					"title": "Muro de Botones"
 				},
 				"credits": {
 					"content": {
-						"audio": "Audio & Songs",
-						"dependencies": "Dependencies",
+						"audio": "Audios & Canciones",
+						"dependencies": "Dependencias",
 						"host": "Hosting",
-						"images": "Images",
-						"websites": "Useful Websites"
+						"images": "Imágenes",
+						"websites": "Paginas utiles"
 					},
-					"title": "Credits"
+					"title": "Créditos"
 				},
 				"sitebox-gallery": {
-					"title": "Sitebox Gallery"
+					"title": "Galería de Sitebox"
 				}
 			}
 		},
 		"projects": {
 			"windows": {
 				"dumpster": {
-					"description": "My personal website hosted on Nekoweb. It will be my little corner of the internet where I'll store all kinds of projects I've made or am currently developing. What you're looking at right now is one of the biggest public projects I have!",
+					"description": "Mi sitio web personal hosteado en Nekoweb, sera mi rincon del internet donde guardare todo tipo de proyecto que he hecho o estoy desarrollando actualmente, lo que estas viendo ahora mismo es uno de mis proyectos publico mas grandes que tengo!",
 					"gallery": {
-						"1-0-0": "A screenshot of the latest version, v1.X, before the massive refactoring in mithril.js. I always tried to go for a transparent design, but I could never get the balance right so that it would be transparent while still making the text legible. It’s the worst design the entire site has ever had. A refactoring was necessary.",
-						"2-0-0": "The first version of the major refactoring, v2.X. The page has been completely overhauled as planned. It is no longer designed using separate HTML files for each section; everything is now contained in a single HTML file and a JS script. The script features a large number of routes and several virtual nodes, allowing the entire website to function as a Single-Page Application SPA. That’s why you can now navigate between pages without having to reload the entire page from scratch!",
-						"2-1-0": "A small but decent QoL (Quality of Life) update for the website, an improved visual style, and a few minor fixes and missing elements carried over from the previous version compared to v1.X"
+						"1-0-0": "Una screenshot de la ultima versión v1.X antes de la masiva refactorización en mithril.js, siempre intente irme por un diseño transparente, pero nunca pude balancearlo lo suficiente para que sea transparente y a la vez legible el texto, es el peor diseño que tuvo toda la pagina. Una refactorización era necesario.",
+						"2-0-0": "La primera versión de la refactorización masiva, v2.X. La pagina cambio por completo como esta programado. Ya no esta todo diseñado por archivos HTML separados para cada sección, todo se encuentra en un solo HTML y script JS. El script cuenta con un montón de rutas y varios nodos virtuales que permite funcionar todo el sitio web en una sola pagina, conocido como SPA Single-Page-Application. Es por eso que ahora puedes cambiar de pagina sin necesidad de recargar todo desde cero!",
+						"2-1-0": "Un pequeño pero decente actualización QoL (Quality of Life) para el sitio web, un mejor estilo visual y algunos pequeños arreglos y cosas faltantes que quedaron de la versión anterior comparado al v1.X"
 					},
-					"title": "Project - Dumpster"
+					"title": "Proyecto - Dumpster"
 				},
 				"leafy": {
-					"description": "A simple Discord bot made with discord.js, that's it. Nice and simple. No external services or complicated setup required.",
-					"title": "Project - Leafy"
+					"description": "Un simple bot para discord hecho en discord.js, nada más, simple como eso. No necesitas servicios externos o un setup complicado. ",
+					"title": "Proyecto - Leafy"
 				}
 			}
 		},
@@ -132,55 +132,55 @@
 				"audio": {
 					"content": {
 						"audio": "Audio",
-						"backgroundMusic": "Background Music",
-						"soundsEffects": "Sound Effects"
+						"backgroundMusic": "Música de fondo",
+						"soundsEffects": "Efectos de sonidos"
 					},
 					"title": "Audio"
 				},
 				"others": {
 					"content": {
-						"languages": "Languages"
+						"languages": "Lenguajes"
 					},
-					"title": "Others"
+					"title": "Otros"
 				},
 				"visual": {
 					"content": {
 						"background": {
 							"options": {
-								"checkboard": "Chess - CSS",
-								"empty": "Empty",
-								"liquify": "Liquid - WebGL 2"
+								"checkboard": "Ajedrez - CSS",
+								"empty": "Vacio",
+								"liquify": "Liquido - WebGL 2"
 							},
-							"title": "Background"
+							"title": "Fondo"
 						},
 						"sidebar": {
 							"options": {
-								"left": "Left",
-								"right": "Right"
+								"left": "Izquierda",
+								"right": "Derecha"
 							},
 							"title": "Sidebar"
 						},
 						"text": {
 							"options": {
-								"readableFont": "Readable font"
+								"readableFont": "Fuente legible"
 							},
-							"title": "Text"
+							"title": "Texto"
 						},
 						"themes": {
 							"options": {
-								"dark": "Dark",
+								"dark": "Oscuro",
 								"darkspace": "Darkspace",
-								"green": "Green",
-								"purple": "Purple"
+								"green": "Verde",
+								"purple": "Morado"
 							},
-							"title": "Topics"
+							"title": "Temas"
 						},
 						"visual-effects": {
 							"options": {
-								"static": "Static",
-								"vignette": "Vignette"
+								"static": "Estática",
+								"vignette": "Viñeta"
 							},
-							"title": "Visual effects"
+							"title": "Efectos visuales"
 						}
 					},
 					"title": "Visual"
@@ -188,52 +188,52 @@
 			},
 			"windows": {
 				"settings": {
-					"buttonConfirm": "Confirm",
-					"buttonReset": "Reset",
-					"title": "Configuration"
+					"buttonConfirm": "Confirmar",
+					"buttonReset": "Reiniciar",
+					"title": "Configuración"
 				}
 			}
 		},
 		"webmaster": {
 			"windows": {
 				"about-me": {
-					"description": "[i][opacity=50][url=/assets/main/videos/about-me/3-fun-things-about-yourself.mp4]How do people introduce themselves without feeling awkward?[/url][/opacity][/i] [br][/br] Hey! I'm Timmy[opacity=50][u][i][tooltip=Originally a palindrome number. (123-6-321)](1236)[/opacity][/tooltip][/i][/u], a 20-year-old guy living in [url=https://www.youtube.com/watch?v=c5CQgsFJm0c]Uruguay[/url]. [br][/br][br][/br] I'm just another average [u][tooltip=Backend Software Developer... NEEEERD]programmer[/tooltip][/u]. My hobbies revolve around pretty much anything related to technology. Gaming, TV shows, movies, 3D modeling, game development, cybersecurity, homelabbing. I've always been interested in [i]Art[/i], drawing, and turning my creativity into something physical, but I was never very good at those kinds of things, so I ended up sitting in front of a computer typing random words until something magical appears.",
-					"title": "About Me"
+					"description": "[i][opacity=50][url=/assets/main/videos/about-me/3-fun-things-about-yourself.mp4]¿Cómo hace la gente para presentarse ellos mismos sin sentirse raro?[/url][/opacity][/i] [br][/br] ¡Hey! Soy Timmy[opacity=50][u][i][tooltip=Originalmente un numero capicua. (123-6-321)](1236)[/opacity][/tooltip][/i][/u], un chabón de 20 años que vive en [url=https://www.youtube.com/watch?v=c5CQgsFJm0c]Uruguay[/url]. [br][/br][br][/br] Simplemente soy otro [u][tooltip=Desarrollador de Software backend... NEEEERD]programador[/tooltip][/u] más del montón. Mis hobbys se basan en cualquier cosa que tenga que ver relacionado con la tecnología. Gaming, series, películas, modelado en 3D, desarrollo de videojuegos, cyberseguridad, homelabbing. Siempre estuve interesado en el [i]Arte[/i], dibujar y plasmar mi creatividad en algo físico, pero nunca se me dio la mano para todo ese tipos de cosas, así que me quede con la compu escribiendo letras hasta que algo mágico aparezca.",
+					"title": "Sobre mi"
 				},
 				"interest": {
 					"gallery": {
-						"gta": "Want the heist with the most money of all? Cayo Perico. Want the most annoying heist? Cayo Perico. Want the heist with the most bugs in history? Cayo Perico. I hope GTA 6 doesn't have a Cayo Perico.",
-						"hl": "One of the best series Valve has ever created, though sadly it has very little content. I'll be waiting for a third installment! :D",
-						"hytale": "A lot of people say it's like Minecraft because it has certain aspects of Minecraft, but it's not quite Minecraft because it's missing some things from Minecraft, so it's a little more like Terraria because it has certain aspects of Terraria, but it's not quite Terraria because it's missing some things from Terraria-",
-						"isaac": "There was absolutely no need to make a cover as intense as this one. The game? Same thing. There was absolutely no need to make it so epic.",
-						"minecraft": "I'm genuinely hyped about Sift, I can't wait any longer. I NEED IT.",
-						"portal1": "You spend 20 minutes staring at a puzzle trying to figure it out...",
-						"portal2": "You spend 20 minutes staring at a puzzle trying to figure it out... This time with a friend!",
-						"roblox": "It’s the only platform in history that has figured out how to create a game engine that’s both so portable and yet so highly programmable that it allows you to have millions of games in a single one just by requesting certain files. It’s the only platform that treats its users like shit. Not even like numbers on a graph. Worse than that.",
-						"scp": "Ignoring the fact that the game is built on an absurdly old and niche engine filled with bugs and fatal crashes, it's the only game that genuinely makes me feel scared. Every new area has a chance of SCP-173 camping around a corner waiting to kill you.",
-						"terraria": "I really love that it focuses more on combat than on the sandbox aspect itself, but without completely neglecting it. Unfortunately, though, starting a new world is horribly slow :(",
-						"tf": "I've put in over a thousand hours into this game, and I'm still playing like crap. It's a complicated and toxic relationship.",
+						"gta": "Quieres el atraco con mas dinero de todos? Cayo perico. Quieres el atraco mas rompe pelotas? Cayo perico. Quieres el atraco con mas bugs de toda la historia? Cayo perico. Espero que GTA 6 no tenga un Cayo perico.",
+						"hl": "Unas de las mejores sagas creada de toda Valve, aunque tristemente una cantidad de contenido muy corto, esperare a una tercera entrega! :D",
+						"hytale": "Mucha gente dice que es como un Minecraft, porque tiene ciertos aspectos de Minecraft, pero no es tan Minecraft porque le falta cosas de Minecraft, así que es un poco mas de Terraria, porque tiene ciertos aspectos de Terraria, pero no es tan Terraria porque le falta cosas de Terraria-",
+						"isaac": "Había 0 necesidad de hacer un cover tan durísimo como este. ¿El juego? También. Había 0 necesidad de hacerlo tan épico.",
+						"minecraft": "Estoy genuinamente hypeado por el Sift, no puedo seguir esperándolo. LO NECESITO.",
+						"portal1": "Tardas 20 minutos quieto mirando al puzzle como resolverlo...",
+						"portal2": "Tardas 20 minutos quieto mirando al puzzle como resolverlo... ¡Esta vez con un amigo!",
+						"roblox": "Es la única plataforma de toda la historia de entender como crear un motor de juego tan portable y a la vez súper programable que permite tener millones de juegos en uno solo con solo pedir ciertos archivos. Es la única plataforma que trata tan mierda a los usuarios. Ni como números en una gráfica, peor que eso.",
+						"scp": "Ignorando el hecho que el juego este hecho en un motor estúpidamente viejo y de nicho con varios errores y crashes fatales. Es el único juego que realmente me hace sentir el terror en mi cuerpo, sabiendo que cada zona que pasas puede haber una posibilidad que SCP-173 este ahí campeando en una esquina para matarte.",
+						"terraria": "Realmente me encanta que se basa mas en el combate que en el sandbox en si, pero no dejándolo tan de lado. Pero tristemente comenzar un mundo nuevo es horrorosamente tan lento :(",
+						"tf": "Tengo mas de mil horas en este juego, y literalmente sigo jugando como la mierda. Es una relación complicada y toxica.",
 						"tres-acordes": "AHRE",
-						"votv": "It's like sitting at your desk for an hour trying to get a signal, only for it to fail in the end and have to start all over again. I love this game, but sometimes it can take a while for an event to trigger, which can get boring or repetitive.",
-						"warframe": "100% recommended. One of the best games and the most F2P-friendly one I've ever played. Sadly, sometimes it goes way overboard with loot, so getting certain characters or advancing through the story can be a grueling grind to the point of burnout. I hope DE can improve some of the farming and tweak certain… mechanics, like having to wait 3 DAYS to craft a Warframe."
+						"votv": "Simulador de estar en el escritorio una hora intentando agarrar una señal para que al final simplemente falle y tengas que hacerlo todo de nuevo. Me encanta este juego pero a veces puede tardar un buen rato que salte un evento que puede volverse aburrido o repetitivo.",
+						"warframe": "Recomendado 100%, uno de los mejores juegos y el mas F2P-Friendly que he conocido, tristemente a veces se va demasiado mucho en el loot que conseguir ciertos personajes o avanzar en la historia puede ser horrorosamente grindeable hasta el punto de quemarte, espero que DE sea capaz de mejorar algunos farmeos y modificar ciertas... Mecánicas, como esperar 3 DIAS crafteando un warframe."
 					},
 					"list": {
-						"games": "Games",
-						"movies": "Movies",
+						"games": "Juegos",
+						"movies": "Películas",
 						"series": "Series"
 					},
-					"title": "Interest"
+					"title": "Aficiones"
 				},
 				"profile": {
-					"title": "Profile"
+					"title": "Perfil"
 				},
 				"tech-stack": {
 					"list": {
 						"infra": "Infra",
-						"languages": "Languages",
-						"software": "Software"
+						"languages": "Lenguajes",
+						"software": "Softwares"
 					},
-					"title": "Tech Stack"
+					"title": "Tech stack"
 				}
 			}
 		}
@@ -244,63 +244,63 @@
 				"blog": "Blog",
 				"changelog": "Changelog"
 			},
-			"title": "Library"
+			"title": "Librería"
 		},
 		"navigation": {
 			"buttons": {
-				"achievements": "Achievements",
-				"configuration": "Configuration",
-				"contact": "Contact",
+				"achievements": "Logros",
+				"configuration": "Configuración",
+				"contact": "Contacto",
 				"guestbook": "Guestbook",
-				"home": "Home",
+				"home": "Inicio",
 				"links": "Links",
-				"projects": "Projects",
+				"projects": "Proyectos",
 				"webmaster": "Webmaster"
 			},
-			"title": "Navigation"
+			"title": "Navegación"
 		}
 	},
 	"toast": {
 		"pages": {
 			"configuration": {
-				"reset": "Are you sure to reset your settings?"
+				"reset": "¿Estas seguro de reiniciar tu configuración?"
 			},
 			"contact": {
-				"connectionFailed": "Could not connect to the server.",
+				"connectionFailed": "No se pudo conectar con el servidor.",
 				"error": "Error",
-				"messageRequired": "The message cannot be empty.",
-				"sendFailed": "The message could not be sent.",
-				"sent": "Sent",
-				"sentDescription": "Your message was sent successfully.",
-				"tooLong": "The message or contact exceeds the allowed limit.",
-				"usernameRequired": "The username cannot be empty."
+				"messageRequired": "El mensaje no puede estar vacío.",
+				"sendFailed": "No se pudo enviar el mensaje.",
+				"sent": "Enviado",
+				"sentDescription": "Tu mensaje fue enviado correctamente.",
+				"tooLong": "El mensaje o contacto supera el límite permitido.",
+				"usernameRequired": "El nombre de usuario no puede estar vacío."
 			},
 			"webmaster": {
 				"status": {
-					"desc": "Wait at least more than a minute to get my status back.",
-					"title": "Stop."
+					"desc": "Espera al menos mas de un minuto para obtener de vuelta mi status.",
+					"title": "Espera."
 				}
 			}
 		},
-		"player": "Playing..."
+		"player": "Reproduciendo..."
 	},
 	"tooltip": {
 		"contact": {
-			"correo": "Click to reveal my email (it's to avoid spambots)"
+			"correo": "Clickea para revelar mi correo (es para evitar los bot de spam)"
 		},
 		"pages": {
 			"links": {
-				"timmy": "If you click me, I will open a page with the url of the button so you can download it."
+				"timmy": "Si me clickeas, abriré una pagina con el url del botón para que puedas descargarlo."
 			},
 			"others": {
-				"follow": "Follow Me"
+				"follow": "Seguirme"
 			},
 			"webmaster": {
 				"list": {
-					"movies": "I wasn't a big fan of watching movies, but I'm watching some lately. \nIf you give me time I will add some later."
+					"movies": "No era muy fan de ver películas, pero estoy viendo algunas últimamente. Si me das tiempo añadiré algunas mas tarde."
 				},
 				"profile": {
-					"status": "Click to find out if I am connected right now on Discord or not."
+					"status": "Clickea para saber si me encuentro conectado ahora mismo en Discord o no."
 				}
 			}
 		}
