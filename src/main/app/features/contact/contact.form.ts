@@ -1,6 +1,7 @@
 import m from "mithril";
 import { showToast } from "../../shared/components/toast.ts";
 import { cLog } from "../../shared/utils/clog.ts";
+import { getTranslation } from "../../shared/services/i18n-translate.ts";
 
 const CONTACT_WORKER_URL = "https://webhook.timmy1236.workers.dev/";
 const MAX_USERNAME_LENGTH = 100;
@@ -24,17 +25,17 @@ export async function sendContactForm(): Promise<void> {
   const message = contactState.form.message.trim();
 
   if (!username) {
-    showToast({ type: "error", playSound: true, name: "toast.pages.contact.error", desc: "toast.pages.contact.usernameRequired" });
+    showToast({ type: "error", playSound: true, name: getTranslation("toast.pages.contact.error"), desc: getTranslation("toast.pages.contact.usernameRequired") });
     return;
   }
 
   if (!message) {
-    showToast({ type: "error", playSound: true, name: "toast.pages.contact.error", desc: "toast.pages.contact.messageRequired" });
+    showToast({ type: "error", playSound: true, name: getTranslation("toast.pages.contact.error"), desc: getTranslation("toast.pages.contact.messageRequired") });
     return;
   }
 
   if (contact.length > MAX_CONTACT_LENGTH || message.length > MAX_MESSAGE_LENGTH || username.length > MAX_USERNAME_LENGTH) {
-    showToast({ type: "error", playSound: true, name: "toast.pages.contact.error", desc: "toast.pages.contact.tooLong" });
+    showToast({ type: "error", playSound: true, name: getTranslation("toast.pages.contact.error"), desc: getTranslation("toast.pages.contact.tooLong") });
     return;
   }
 
@@ -51,18 +52,18 @@ export async function sendContactForm(): Promise<void> {
     await response.text();
 
     if (!response.ok) {
-      showToast({ type: "error", playSound: true, name: "toast.pages.contact.error", desc: "toast.pages.contact.sendFailed" });
+      showToast({ type: "error", playSound: true, name: getTranslation("toast.pages.contact.error"), desc: getTranslation("toast.pages.contact.sendFailed") });
       return;
     }
 
     contactState.form.username = "";
     contactState.form.contact = "";
     contactState.form.message = "";
-    showToast({ type: "affirmative", playSound: true, name: "toast.pages.contact.sent", desc: "toast.pages.contact.sentDescription" });
+    showToast({ type: "affirmative", playSound: true, name: getTranslation("toast.pages.contact.sent"), desc: getTranslation("toast.pages.contact.sentDescription") });
   }
   catch (error) {
     cLog("ERROR", "contact-form", "Error al enviar el formulario", error);
-    showToast({ type: "error", playSound: true, name: "toast.pages.contact.error", desc: "toast.pages.contact.connectionFailed" });
+    showToast({ type: "error", playSound: true, name: getTranslation("toast.pages.contact.error"), desc: getTranslation("toast.pages.contact.connectionFailed") });
   }
   finally {
     contactState.submitting = false;

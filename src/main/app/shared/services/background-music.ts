@@ -1,6 +1,7 @@
 import { showToast } from "../components/toast";
 import { getSettings } from "./settings";
 import { cLog } from "../utils/clog";
+import { getTranslation } from "./i18n-translate";
 
 let enabled = false;
 let manuallyPaused = false;
@@ -65,7 +66,7 @@ function _playSong(): void {
   if (lastSong !== songSrc) {
     let songName = songSrc.split("/").pop()?.slice(0, -4).replace(/_/g, " ");
     if (!songName) songName = "null";
-    showToast({ type: "info", name: "toast.player", desc: songName });
+    showToast({ type: "info", name: getTranslation("toast.player"), desc: songName });
   }
 
   lastSong = songSrc;

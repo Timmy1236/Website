@@ -1,5 +1,6 @@
 import { showToast } from "../../shared/components/toast";
 import { unlockAchievement } from "../../shared/services/achievements";
+import { getTranslation } from "../../shared/services/i18n-translate";
 import { cLog } from "../../shared/utils/clog";
 
 export interface LanyardResponse {
@@ -28,7 +29,7 @@ export async function loadStatus() {
   }
   else {
     cLog("INFO", "Discord", "Intento de obtener el status de Discord cuando no paso mas de un minuto.");
-    showToast({ type: "info", playSound: true, name: "toast.pages.webmaster.status.title", desc: "toast.pages.webmaster.status.desc" });
+    showToast({ type: "info", playSound: true, name: getTranslation("toast.pages.webmaster.status.title"), desc: getTranslation("toast.pages.webmaster.status.desc") });
   }
 }
 

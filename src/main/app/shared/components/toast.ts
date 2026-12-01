@@ -1,4 +1,3 @@
-import { getTranslation } from "../services/i18n-translate";
 import { getSettings } from "../services/settings";
 import { cLog } from "../utils/clog";
 
@@ -33,11 +32,11 @@ export function showToast(options: ToastOptions): void {
 
   const toastName = document.createElement("p");
   toastName.className = "toast-name";
-  toastName.textContent = getTranslation(options.name);
+  toastName.textContent = options.name;
 
   const toastDesc = document.createElement("p");
   toastDesc.className = "toast-desc";
-  toastDesc.textContent = getTranslation(options.desc);
+  toastDesc.textContent = options.desc;
 
   toast.append(toastName, toastDesc);
   stack.appendChild(toast);
