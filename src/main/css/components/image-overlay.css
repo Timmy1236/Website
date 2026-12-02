@@ -31,6 +31,7 @@
   box-sizing: border-box;
   gap: 20px;
   overflow: hidden;
+  pointer-events: none;
 }
 
 .image-overlay-section-frame {
@@ -66,6 +67,7 @@
   border: 3px solid var(--color-foreground);
   box-sizing: border-box;
   object-fit: contain;
+  pointer-events: all;
 }
 
 .image-overlay-info-panel {
@@ -76,6 +78,7 @@
   min-height: 0;
   max-width: 440px;
   overflow: hidden;
+  pointer-events: all;
 }
 
 .image-overlay-section-frame > .image-overlay-main-wrap,
