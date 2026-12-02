@@ -1,3 +1,4 @@
+/* stylelint-disable plugin/no-unsupported-browser-features */
 @font-face {
   font-family: Pixel;
   src: url("/assets/main/fonts/pixel.woff2") format("woff2");
@@ -5,12 +6,7 @@
 }
 
 html {
-  /* stylelint-disable-next-line plugin/no-unsupported-browser-features */
   scrollbar-width: none;
-}
-
-::-webkit-scrollbar-track {
-  background: transparent;
 }
 
 body {
@@ -68,4 +64,23 @@ textarea {
   max-height: 300px;
   min-width: 200px;
   min-height: 100px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-foreground) var(--color-background);
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--color-foreground);
+  border-radius: 4px;
 }

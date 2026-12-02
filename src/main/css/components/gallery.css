@@ -4,8 +4,6 @@
   overflow-y: hidden;
   white-space: nowrap;
   padding: 3px 1px;
-  scrollbar-width: thin;
-  scrollbar-color: var(--color-foreground) var(--color-background);
 }
 
 .gallery-item {
