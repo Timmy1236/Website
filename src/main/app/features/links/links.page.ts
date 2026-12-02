@@ -4,7 +4,6 @@ import { createImageOverlay } from "../../shared/components/image-overlay.ts";
 import { setCurrentPath } from "../../shared/services/dynamic-meta.ts";
 import { getTranslation } from "../../shared/services/i18n-translate.ts";
 import { panel } from "../../shared/components/panels.ts";
-import { siteboxGalleryStyles, renderSiteboxIframe } from "./links.sitebox.gallery.ts";
 import { addAchievementProgress } from "../../shared/services/achievements.ts";
 
 const Others = {
@@ -110,11 +109,6 @@ const Others = {
             ])
           ])
         ]
-      }),
-
-      m(panel, {
-        title: getTranslation("main.links.windows.sitebox-gallery.title"),
-        content: m(".sitebox-gallery", siteboxGalleryStyles.map(renderSiteboxIframe))
       }),
 
       m(panel, {
