@@ -10,6 +10,7 @@
 .tree-header {
   position: relative;
   padding-left: 20px;
+  color: var(--color-text);
 }
 
 .tree-header::before {
