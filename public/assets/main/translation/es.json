@@ -122,9 +122,13 @@
 					"title": "Proyecto - Dumpster"
 				},
 				"leafy": {
-					"description": "Un simple bot para discord hecho en discord.js, nada más, simple como eso. No necesitas servicios externos o un setup complicado. ",
+					"description": "Un simple bot para discord hecho en discord.js, nada más, simple como eso. No necesitas servicios externos o un setup complicado.",
 					"title": "Proyecto - Leafy"
-				}
+				},
+        "autoinput": {
+          "description": "(SUPER W.I.P) Un simple programa nativo que permite automatizar los inputs del mouse y del teclado.",
+          "title": "Proyecto - AutoInput"
+        }
 			}
 		},
 		"settings": {

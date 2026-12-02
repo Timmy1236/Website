@@ -36,7 +36,7 @@ const Project = {
           ]),
 
           m(".projects-links", [
-            m("button.button", { onclick: () => window.open("https://github.com/Timmy1236/Website", "_blank") }, m("img", { src: "/assets/main/images/icons/socials/github.png", alt: "" }), "GitHub")
+            m("button.button", { onclick: () => window.open("https://github.com/Timmy1236/Website", "_blank") }, m("img", { src: "/assets/main/images/icons/socials/github.png", alt: "" }), "Source Code")
           ])
         ]
       }),
@@ -45,7 +45,7 @@ const Project = {
         title: getTranslation("main.projects.windows.leafy.title"),
         content: [
           m(".project-header", [
-            m(".project-icon", m("img", { src: "/assets/main/images/icons/leafy.webp", alt: "Leafy icon" })),
+            m(".project-icon", m("img", { src: "/assets/main/images/pages/projects/leafy/icon.webp", alt: "Leafy icon" })),
             m("h2.project-title", "Leafy")
           ]),
 
@@ -54,7 +54,25 @@ const Project = {
           ]),
 
           m(".projects-links", [
-            m("button.button", { onclick: () => window.open("https://github.com/Timmy1236/Leafy", "_blank") }, m("img", { src: "/assets/main/images/icons/socials/github.png", alt: "" }), "GitHub")
+            m("button.button", { onclick: () => window.open("https://github.com/Timmy1236/Leafy", "_blank") }, m("img", { src: "/assets/main/images/icons/socials/github.png", alt: "" }), "Source Code")
+          ])
+        ]
+      }),
+
+      m(panel, {
+        title: getTranslation("main.projects.windows.autoinput.title"),
+        content: [
+          m(".project-header", [
+            m(".project-icon", m("img", { src: "/assets/main/images/pages/projects/autoinput/icon.webp", alt: "AutoInput icon" })),
+            m("h2.project-title", "AutoInput")
+          ]),
+
+          m(".project-body", [
+            m("p.project-description", getTranslation("main.projects.windows.autoinput.description"))
+          ]),
+
+          m(".projects-links", [
+            m("button.button", { onclick: () => window.open("https://github.com/Timmy1236/AutoInput", "_blank") }, m("img", { src: "/assets/main/images/icons/socials/github.png", alt: "" }), "Source Code")
           ])
         ]
       })
