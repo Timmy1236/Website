@@ -189,3 +189,12 @@ function _onKeyDown(): void {
 function _onKeyUp(): void {
   keyDown = false;
 }
+
+export function setSoundsPause(pause: boolean) {
+  if (pause) {
+    _disconnectAudioEvents();
+  }
+  else {
+    _connectAudioEvents();
+  }
+}

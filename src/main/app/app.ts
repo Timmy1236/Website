@@ -6,6 +6,7 @@ import { initSettings } from "./shared/services/settings.ts";
 import { initTooltip } from "./shared/handlers/tooltip.ts";
 import { initToast } from "./shared/components/toast.ts";
 import { initShorcuts } from "./shared/handlers/shortcuts.ts";
+import { initBrowserEvents } from "./shared/services/browser-events.ts";
 
 import Layout from "./shared/components/layout.ts";
 import Home from "./features/home/home.page.ts";
@@ -27,6 +28,7 @@ async function startApp() {
     // NOTE: Esto se podría mejorar en algún futuro, en vez de cargar todos los scripts y después verificar si son activados por el usuario, verificar primero si son necesarios y después cargarlos.
     cLog("INFO", "App", "Paso 2/3: Inicializando las funciones restantes: toast, tooltip, atajos, etc...");
     await Promise.all([
+      initBrowserEvents(),
       initToast(),
       initTooltip(),
       initShorcuts()

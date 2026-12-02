@@ -20,10 +20,6 @@ export function enableAutoplay() {
   manuallyPaused = false;
 
   document.body.addEventListener("click", _startPlayback, { once: true });
-
-  window.addEventListener("blur", _handleAudioFocus);
-  window.addEventListener("focus", _handleAudioFocus);
-
   audio.addEventListener("ended", _onSongEnded);
 }
 
@@ -33,10 +29,6 @@ export function disableAutoplay() {
   enabled = false;
 
   document.body.removeEventListener("click", _startPlayback);
-
-  window.removeEventListener("blur", _handleAudioFocus);
-  window.removeEventListener("focus", _handleAudioFocus);
-
   audio.removeEventListener("ended", _onSongEnded);
   audio.pause();
   audio.removeAttribute("src");
@@ -92,9 +84,11 @@ export function handleAudioPause() {
   }
 }
 
-/** Si el usuario ignora la pagina, se detendrá la música, continuara si el usuario vuelve. */
-function _handleAudioFocus() {
-  if (!enabled || !audio.src || manuallyPaused) return;
-  if (document.hasFocus()) _resumePlayback();
-  else audio.pause();
+export function setMusicPause(pause: boolean) {
+  if (pause) {
+    audio.pause();
+  }
+  else {
+    _resumePlayback();
+  }
 }

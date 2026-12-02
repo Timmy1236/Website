@@ -173,3 +173,12 @@ export function saveSettings(newSettings: Settings): void {
 export function getSettings(): Settings {
   return { ...currentSettings };
 }
+
+export function setBackgroundPause(enabled: boolean): void {
+  if (enabled) {
+    webGLBackground?.pause();
+  }
+  else {
+    webGLBackground?.resume();
+  }
+}

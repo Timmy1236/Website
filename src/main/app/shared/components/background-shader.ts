@@ -5,6 +5,8 @@ import vertexSource from "../../../../../public/assets/main/shaders/background.v
 
 export interface WebGLBackground {
   updateThemeColors(): void
+  pause(): void
+  resume(): void
   destroy(): void
 }
 
@@ -20,6 +22,7 @@ export function initializeWebGLBackground(canvas: HTMLCanvasElement): WebGLBackg
   let buffer: WebGLBuffer | null = null;
   let frameId = 0;
   let destroyed = false;
+  let paused = false;
 
   const destroy = () => {
     if (destroyed) return;
@@ -103,8 +106,23 @@ export function initializeWebGLBackground(canvas: HTMLCanvasElement): WebGLBackg
       gl.drawArrays(gl.TRIANGLES, 0, 6);
     }
 
+    const pause = () => {
+      if (destroyed || paused) return;
+
+      paused = true;
+      cancelAnimationFrame(frameId);
+    };
+
+    const resume = () => {
+      if (destroyed || !paused) return;
+
+      paused = false;
+      lastTime = 0;
+      frameId = requestAnimationFrame(render);
+    };
+
     frameId = requestAnimationFrame(render);
-    return { updateThemeColors, destroy };
+    return { updateThemeColors, pause, resume, destroy };
   }
   catch (error) {
     destroy();
