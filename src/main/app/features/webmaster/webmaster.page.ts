@@ -83,7 +83,7 @@ const webmasterPage = {
           m("h2", getTranslation("main.webmaster.windows.interest.list.games")),
           m(".gallery-container", { style: "--gallery-width: 100; --gallery-height: 150;" }, [
             gamesCover.map(cover =>
-              m("a.gallery-item", { href: cover.link, onclick: (e: MouseEvent) => { e.preventDefault(); createImageOverlay({ image: cover.cover, title: cover.title, description: cover.fact, link: cover.link, previewWidth: 600 }); } }, [
+              m("a.gallery-item", { onclick: (e: MouseEvent) => { e.preventDefault(); createImageOverlay({ image: cover.cover, title: cover.title, description: cover.fact, previewWidth: 600 }); } }, [
                 m("img.gallery-image", { src: cover.coverPreview, alt: `A clickable cover art image for the game: ${cover.title}` })
               ])
             )
@@ -91,7 +91,7 @@ const webmasterPage = {
           m("h2", getTranslation("main.webmaster.windows.interest.list.series")),
           m(".gallery-container", { style: "--gallery-width: 100; --gallery-height: 150;" }, [
             seriesCover.map(cover =>
-              m("a.gallery-item", { href: cover.link, onclick: (e: MouseEvent) => { e.preventDefault(); createImageOverlay({ image: cover.cover, title: cover.title, description: cover.fact, link: cover.link, previewWidth: 600 }); } }, [
+              m("a.gallery-item", { onclick: (e: MouseEvent) => { e.preventDefault(); createImageOverlay({ image: cover.cover, title: cover.title, description: cover.fact, previewWidth: 600 }); } }, [
                 m("img.gallery-image", { src: cover.coverPreview, alt: `A clickable cover art image for the serie: ${cover.title}` })
               ])
             )
@@ -99,7 +99,7 @@ const webmasterPage = {
           m("h2", { "data-tooltip-i18n": "tooltip.pages.webmaster.list.movies" }, getTranslation("main.webmaster.windows.interest.list.movies")),
           m(".gallery-container", { style: "--gallery-width: 100; --gallery-height: 150;" }, [
             moviesCover.map(cover =>
-              m("a.gallery-item", { href: cover.link, onclick: (e: MouseEvent) => { e.preventDefault(); createImageOverlay({ image: cover.cover, title: cover.title, description: cover.fact, link: cover.link, previewWidth: 600 }); } }, [
+              m("a.gallery-item", { onclick: (e: MouseEvent) => { e.preventDefault(); createImageOverlay({ image: cover.cover, title: cover.title, description: cover.fact, previewWidth: 600 }); } }, [
                 m("img.gallery-image", { src: cover.coverPreview, alt: `A clickable cover art image for the movie: ${cover.title}` })
               ])
             )
