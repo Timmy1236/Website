@@ -36,7 +36,7 @@ const Project = {
           ]),
 
           m(".projects-links", [
-            m("button.button", { onclick: () => window.open("https://github.com/Timmy1236/Website", "_blank") }, m("img", { src: "/assets/main/images/icons/socials/github.png", alt: "" }), "Source Code")
+            m("a.button", { href: "https://github.com/Timmy1236/Website", target: "_blank", rel: "noopener noreferrer" }, m("img", { src: "/assets/main/images/icons/socials/github.png", alt: "" }), getTranslation("main.projects.sourceCode"))
           ])
         ]
       }),
@@ -54,7 +54,7 @@ const Project = {
           ]),
 
           m(".projects-links", [
-            m("button.button", { onclick: () => window.open("https://github.com/Timmy1236/Leafy", "_blank") }, m("img", { src: "/assets/main/images/icons/socials/github.png", alt: "" }), "Source Code")
+            m("a.button", { href: "https://github.com/Timmy1236/Leafy", target: "_blank", rel: "noopener noreferrer" }, m("img", { src: "/assets/main/images/icons/socials/github.png", alt: "" }), getTranslation("main.projects.sourceCode"))
           ])
         ]
       }),
@@ -72,7 +72,7 @@ const Project = {
           ]),
 
           m(".projects-links", [
-            m("button.button", { onclick: () => window.open("https://github.com/Timmy1236/AutoInput", "_blank") }, m("img", { src: "/assets/main/images/icons/socials/github.png", alt: "" }), "Source Code")
+            m("a.button", { href: "https://github.com/Timmy1236/AutoInput", target: "_blank", rel: "noopener noreferrer" }, m("img", { src: "/assets/main/images/icons/socials/github.png", alt: "" }), getTranslation("main.projects.sourceCode"))
           ])
         ]
       })

@@ -113,6 +113,7 @@
 			}
 		},
 		"projects": {
+			"sourceCode": "Código fuente",
 			"windows": {
 				"dumpster": {
 					"description": "Mi sitio web personal hosteado en Nekoweb, sera mi rincon del internet donde guardare todo tipo de proyecto que he hecho o estoy desarrollando actualmente, lo que estas viendo ahora mismo es uno de mis proyectos publico mas grandes que tengo!",

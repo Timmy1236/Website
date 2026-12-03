@@ -5,16 +5,21 @@ import { getTranslation } from "../services/i18n-translate";
 let isTransitioning = false;
 let currentPath: string;
 
-function navBtn(label: string, external: boolean, path: string, img: string | null) {
+function navBtn(label: string, path: string, img: string | null) {
   const isActive = (currentPath ? currentPath : m.route.get()) === path;
-  const attrs: m.Attributes = { "data-sound-release": "buttonRelease", "data-sound-click": "buttonClick", "data-sound-hover": "buttonHover", onclick: () => external ? _externalNavigate(path) : _navigate(path), class: isActive ? "active" : "" };
+  const attrs: m.Attributes = { "data-sound-release": "buttonRelease", "data-sound-click": "buttonClick", "data-sound-hover": "buttonHover", onclick: () => _navigate(path), class: isActive ? "active" : "" };
 
   return m("button.button.button-sidebar", attrs, [
-    m("img", {
-      src: img ? `/assets/main/images/icons/utils/${img}.png` : "/assets/main/images/icons/utils/no-icon.png",
-      alt: "",
-      width: "16px", height: "16px"
-    }),
+    m("img", { src: img ? `/assets/main/images/icons/utils/${img}.png` : "/assets/main/images/icons/utils/no-icon.png", alt: "", width: "16px", height: "16px" }),
+    m("span", getTranslation(label))
+  ]);
+}
+
+function extNavBtn(label: string, path: string, img: string | null) {
+  const attrs: m.Attributes = { "data-sound-release": "buttonRelease", "data-sound-click": "buttonClick", "data-sound-hover": "buttonHover", href: path };
+
+  return m("a.button.button-sidebar", attrs, [
+    m("img", { src: img ? `/assets/main/images/icons/utils/${img}.png` : "/assets/main/images/icons/utils/no-icon.png", alt: "", width: "16px", height: "16px" }),
     m("span", getTranslation(label))
   ]);
 }
@@ -45,13 +50,9 @@ function _libraryButtons() {
   const { language } = getSettings();
 
   return [
-    navBtn("sidebar.library.buttons.blog", true, `/library/${language}/blog/index.html`, "doc-text"),
-    navBtn("sidebar.library.buttons.changelog", true, `/library/${language}/changelog/index.html`, "doc-changelog")
+    extNavBtn("sidebar.library.buttons.blog", `/library/${language}/blog/index.html`, "doc-text"),
+    extNavBtn("sidebar.library.buttons.changelog", `/library/${language}/changelog/index.html`, "doc-changelog")
   ];
-}
-
-function _externalNavigate(url: string) {
-  setTimeout(() => { window.location.href = url; }, 150); // Un mini delay extra :3
 }
 
 export default {
@@ -65,13 +66,13 @@ export default {
           ]),
           m(".panel-content", [
             m(".sidebar-buttons-container", [
-              navBtn("sidebar.navigation.buttons.home", false, "/home", "home"),
-              navBtn("sidebar.navigation.buttons.projects", false, "/projects", "proyect"),
-              navBtn("sidebar.navigation.buttons.webmaster", false, "/webmaster", "user"),
-              navBtn("sidebar.navigation.buttons.contact", false, "/contact", "contact"),
-              navBtn("sidebar.navigation.buttons.links", false, "/links", "link"),
-              navBtn("sidebar.navigation.buttons.achievements", false, "/achievements", "achievement"),
-              navBtn("sidebar.navigation.buttons.configuration", false, "/configuration", "settings")
+              navBtn("sidebar.navigation.buttons.home", "/home", "home"),
+              navBtn("sidebar.navigation.buttons.projects", "/projects", "proyect"),
+              navBtn("sidebar.navigation.buttons.webmaster", "/webmaster", "user"),
+              navBtn("sidebar.navigation.buttons.contact", "/contact", "contact"),
+              navBtn("sidebar.navigation.buttons.links", "/links", "link"),
+              navBtn("sidebar.navigation.buttons.achievements", "/achievements", "achievement"),
+              navBtn("sidebar.navigation.buttons.configuration", "/configuration", "settings")
             ])
           ])
         ])
