@@ -17,9 +17,9 @@ export function initShorcuts() {
   // No molestar si el usuario usa Ctrl+X, Alt+X, o... Meta+X?????
     if (event.ctrlKey || event.altKey || event.metaKey) return;
 
-    // No activar mientras escribe en un input o textarea
+    // No activar mientras se interactúa con un control editable.
     const target = event.target;
-    if (target instanceof HTMLElement && target.closest("input, textarea")) return;
+    if (target instanceof HTMLElement && target.closest("input, textarea, select, [contenteditable='true'], [role='textbox']")) return;
 
     // Shortcuts
     switch (event.key) {
