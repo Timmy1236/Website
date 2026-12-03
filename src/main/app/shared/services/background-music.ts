@@ -88,7 +88,7 @@ export function setMusicPause(pause: boolean) {
   if (pause) {
     audio.pause();
   }
-  else {
+  else if (enabled && !manuallyPaused && audio.src) {
     _resumePlayback();
   }
 }
