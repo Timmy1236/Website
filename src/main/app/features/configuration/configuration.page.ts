@@ -187,7 +187,7 @@ const ConfigurationPage = {
                   type: "range", id: "music-volume-slider", min: 0, max: 100, step: 1, value: draft.musicVolume, "aria-label": "Music volume",
                   oninput: (e: Event) => { draft.musicVolume = Number((e.target as HTMLInputElement).value); }
                 }),
-                m("label", { for: "music-volume-slider" }, `Music volume: ${draft.musicVolume}%`)
+                m("label", { for: "music-volume-slider" }, getTranslation("main.settings.sub-windows.audio.content.musicVolume").replace("{value}", String(draft.musicVolume)))
               ]),
 
               m(".option", [

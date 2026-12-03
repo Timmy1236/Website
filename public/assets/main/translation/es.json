@@ -139,6 +139,7 @@
 					"content": {
 						"audio": "Audio",
 						"backgroundMusic": "Música de fondo",
+						"musicVolume": "Volumen de música: {value}%",
 						"soundsEffects": "Efectos de sonidos"
 					},
 					"title": "Audio"
