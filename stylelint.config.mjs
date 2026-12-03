@@ -12,7 +12,7 @@ export default {
     ]
   },
   ignoreFiles: [
-    "public/dist/**/*.css",
+    "public/**/dist/**/*.css",
     "public/elements.css"
   ]
 };
