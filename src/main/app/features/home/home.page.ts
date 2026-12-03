@@ -54,7 +54,7 @@ const Home = {
           title: getTranslation("main.home.windows.latestChangelog.title"),
           content: [
             this.error
-              ? m("p", "Error")
+              ? m("p", getTranslation("main.home.error"))
               : this.latest
                 ? m("div.entry-content", [
                   m("div", [
@@ -68,7 +68,7 @@ const Home = {
                     m("img.entry-image", { src: this.latest.changelog.preview })
                   ])
                 ])
-                : m("p", "Cargando...")
+                : m("p", getTranslation("main.home.loading"))
           ]
         }),
 
@@ -77,7 +77,7 @@ const Home = {
           title: getTranslation("main.home.windows.latestBlog.title"),
           content: [
             this.error
-              ? m("p", "Error")
+              ? m("p", getTranslation("main.home.error"))
               : this.latest
                 ? m("div.entry-content", [
                   m("div", [
@@ -91,7 +91,7 @@ const Home = {
                     m("img.entry-image", { src: this.latest.blog.preview })
                   ])
                 ])
-                : m("p", "Cargando...")
+                : m("p", getTranslation("main.home.loading"))
           ]
         })
       ])

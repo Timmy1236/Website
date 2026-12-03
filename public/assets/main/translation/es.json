@@ -64,6 +64,8 @@
 			}
 		},
 		"home": {
+			"error": "No se pudo cargar este contenido.",
+			"loading": "Cargando...",
 			"windows": {
 				"latestBlog": {
 					"title": "Ultimo Blog"
