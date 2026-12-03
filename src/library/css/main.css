@@ -1,4 +1,4 @@
-/* Components */
+/* Base */
 @import url("./base/variables.css");
 @import url("./base/reset.css");
 @import url("./base/elements.css");
@@ -13,3 +13,6 @@
 
 /* Components */
 @import url("./components/cards.css");
+
+/* Accessibility */
+@import url("./accessibility/responsive.css");

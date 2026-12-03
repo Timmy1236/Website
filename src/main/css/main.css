@@ -34,3 +34,6 @@
 @import url("./components/image-overlay.css");
 @import url("./components/tree.css");
 @import url("./components/gallery.css");
+
+/* Accessibility */
+@import url("./accessibility/responsive.css");
