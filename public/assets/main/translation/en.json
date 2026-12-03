@@ -64,6 +64,8 @@
 			}
 		},
 		"home": {
+			"error": "No se pudo cargar este contenido.",
+			"loading": "Cargando...",
 			"windows": {
 				"latestBlog": {
 					"title": "Latest blog"
@@ -111,6 +113,7 @@
 			}
 		},
 		"projects": {
+			"sourceCode": "Código fuente",
 			"windows": {
 				"dumpster": {
 					"description": "My personal website hosted on Nekoweb. It will be my little corner of the internet where I'll store all kinds of projects I've made or am currently developing. What you're looking at right now is one of the biggest public projects I have!",
@@ -137,6 +140,7 @@
 					"content": {
 						"audio": "Audio",
 						"backgroundMusic": "Background Music",
+						"musicVolume": "Volumen de música: {value}%",
 						"soundsEffects": "Sound Effects"
 					},
 					"title": "Audio"
