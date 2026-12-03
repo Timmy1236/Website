@@ -64,6 +64,8 @@
 			}
 		},
 		"home": {
+			"error": "No se pudo cargar este contenido.",
+			"loading": "Cargando...",
 			"windows": {
 				"latestBlog": {
 					"title": "Latest blog"
@@ -83,7 +85,7 @@
 					"content": {
 						"likes": "Cool Sites",
 						"myButton": "... Me",
-						"neighbors": "Vecinos",
+						"neighbors": "Neighbors",
 						"notes": {
 							"chantu": "The first person I met when I switched from GitHub Pages to Nekoweb, so friendly!",
 							"dimden": "It's dimden, the creator of nekoweb, duh.",
@@ -111,6 +113,7 @@
 			}
 		},
 		"projects": {
+			"sourceCode": "Código fuente",
 			"windows": {
 				"dumpster": {
 					"description": "My personal website hosted on Nekoweb. It will be my little corner of the internet where I'll store all kinds of projects I've made or am currently developing. What you're looking at right now is one of the biggest public projects I have!",
@@ -122,8 +125,12 @@
 					"title": "Project - Dumpster"
 				},
 				"leafy": {
-					"description": "A simple Discord bot made with discord.js, that's it. Nice and simple. No external services or complicated setup required.",
+					"description": "Un simple bot para discord hecho en discord.js, nada más, simple como eso. No necesitas servicios externos o un setup complicado.",
 					"title": "Project - Leafy"
+				},
+				"autoinput": {
+					"description": "(SUPER W.I.P) Un simple programa nativo que permite automatizar los inputs del mouse y del teclado.",
+					"title": "Proyecto - AutoInput"
 				}
 			}
 		},
@@ -133,6 +140,7 @@
 					"content": {
 						"audio": "Audio",
 						"backgroundMusic": "Background Music",
+						"musicVolume": "Volumen de música: {value}%",
 						"soundsEffects": "Sound Effects"
 					},
 					"title": "Audio"
