@@ -40,6 +40,7 @@ async function _getStatus() {
     statusElement.textContent = "...";
 
     const response = await fetch("https://api.lanyard.rest/v1/users/375889010419171328");
+    if (!response.ok) throw new Error(`Lanyard HTTP ${response.status}`);
     const json: LanyardResponse = await response.json();
 
     if (!json.success) throw new Error("No se pudo obtener la información del usuario.");
@@ -58,7 +59,7 @@ async function _getStatus() {
 
     const current = statusMap[status as Status] || statusMap.offline;
 
-    if (current.text == "Online") {
+    if (current.text === "Online") {
       unlockAchievement("owner");
     }
 
