@@ -9,6 +9,8 @@ const mainOptions = {
   outdir: "public/main/dist",
   plugins: [glsl({ minify: true })],
   bundle: true,
+  splitting: true,
+  format: "esm",
   minify: true,
   external: ["/assets/*"]
 };
