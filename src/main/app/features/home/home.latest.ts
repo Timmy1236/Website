@@ -2,19 +2,27 @@ import { getSettings } from "../../shared/services/settings.ts";
 import type { Latest } from "./home.page.ts";
 
 let latestPromise: Promise<Latest> | null = null;
+let latestLanguage: string | null = null;
 
 export function getLatest(): Promise<Latest> {
-  if (!latestPromise) {
-    const { language } = getSettings();
-    latestPromise = fetch(`/library/latest/${language}.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        return r.json();
-      })
-      .catch((err) => {
+  const { language } = getSettings();
+
+  if (!latestPromise || latestLanguage !== language) {
+    latestLanguage = language;
+
+    const request = fetch(`/library/latest/${language}.json`).then((response) => {
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
+    }).catch((error) => {
+      if (latestPromise === request) {
         latestPromise = null;
-        throw err;
-      });
+        latestLanguage = null;
+      }
+
+      throw error;
+    });
+
+    latestPromise = request;
   }
   return latestPromise;
 }
