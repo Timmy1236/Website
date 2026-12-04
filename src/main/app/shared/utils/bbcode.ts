@@ -2,6 +2,14 @@ const EMOJI_MAP: Record<string, string> = {
   wave: "wave.gif"
 };
 
+const HTML_ESCAPES: Record<string, string> = {
+  "&": "&amp;",
+  "<": "&lt;",
+  ">": "&gt;",
+  "\"": "&quot;",
+  "'": "&#39;"
+};
+
 type ReplaceFn = (match: string, ...groups: string[]) => string;
 
 /**
@@ -64,7 +72,7 @@ const BBCODE_RULES: { pattern: RegExp, replace: string | ReplaceFn }[] = [
 ];
 
 export function parseBBCode(text: string): string {
-  let result = text;
+  let result = text.replace(/[&<>"']/g, character => HTML_ESCAPES[character]);
 
   for (const rule of BBCODE_RULES) {
     result = result.replace(rule.pattern, rule.replace as string);
