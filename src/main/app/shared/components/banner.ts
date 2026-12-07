@@ -24,7 +24,7 @@ export default {
             m(".banner-stat", [
               m("img.stat-icon", { src: "/assets/main/images/icons/utils/user.png", alt: "followers" }),
               m("span", getNekoStat("followers")),
-              m("a.stat-action", { href: "https://nekoweb.org/follow/timmy.nekoweb.org/", "data-tooltip-i18n": "tooltip.pages.others.follow" },
+              m("a.stat-action", { href: "https://nekoweb.org/follow/timmy.nekoweb.org/", "data-tooltip": "tooltip.pages.others.follow" },
                 m("img", { src: "/assets/main/images/icons/utils/follow.png", alt: "follow" })
               )
             ]),

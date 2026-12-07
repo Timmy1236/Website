@@ -119,10 +119,10 @@ const Contact = {
             m("p", m.trust(parseBBCode(getTranslation("main.contact.windows.socials.content.description")))),
             m("p", m.trust(parseBBCode(getTranslation("main.contact.windows.socials.content.email")))),
             m("a#email1", {
-              onclick: function () { reveal("proton"); }, "data-tooltip-i18n": "tooltip.contact.correo"
+              onclick: function () { reveal("proton"); }, "data-tooltip": "tooltip.contact.correo"
             }, "#t##p##m#"),
             m("a#email2", {
-              onclick: function () { reveal("outlook"); }, "data-tooltip-i18n": "tooltip.contact.correo"
+              onclick: function () { reveal("outlook"); }, "data-tooltip": "tooltip.contact.correo"
             }, "#t##o##c#"),
             m("p", m.trust(parseBBCode(getTranslation("main.contact.windows.socials.content.discord")))),
             m("a", { href: "https://discordapp.com/users/375889010419171328" }, "@timmy1236")

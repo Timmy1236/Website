@@ -25,7 +25,7 @@ const webmasterPage = {
               ),
               m(".profile-info", [
                 m("h2.profile-username", "Timmy1236"),
-                m("p.profile-status#status", { "data-tooltip-i18n": "tooltip.pages.webmaster.profile.status", onclick: loadStatus }, "Status")
+                m("p.profile-status#status", { "data-tooltip": "tooltip.pages.webmaster.profile.status", onclick: loadStatus }, "Status")
               ])
             ]),
             m(".profile-section", [
@@ -96,7 +96,7 @@ const webmasterPage = {
               ])
             )
           ]),
-          m("h2", { "data-tooltip-i18n": "tooltip.pages.webmaster.list.movies" }, getTranslation("main.webmaster.windows.interest.list.movies")),
+          m("h2", { "data-tooltip": "tooltip.pages.webmaster.list.movies" }, getTranslation("main.webmaster.windows.interest.list.movies")),
           m(".gallery-container", { style: "--gallery-width: 100; --gallery-height: 150;" }, [
             moviesCover.map(cover =>
               m("a.gallery-item", { onclick: (e: MouseEvent) => { e.preventDefault(); createImageOverlay({ image: cover.cover, title: cover.title, description: cover.fact, previewWidth: 600 }); } }, [
