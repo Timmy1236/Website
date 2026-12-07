@@ -64,6 +64,8 @@
 			}
 		},
 		"home": {
+			"error": "Error on loading the content.",
+			"loading": "Loading...",
 			"windows": {
 				"latestBlog": {
 					"title": "Latest blog"
@@ -83,9 +85,9 @@
 					"content": {
 						"likes": "Cool Sites",
 						"myButton": "... Me",
-						"neighbors": "Vecinos",
+						"neighbors": "Neighbors",
 						"notes": {
-							"chantu": "The first person I met when I switched from GitHub Pages to Nekoweb, so friendly!",
+							"chantu": "The first person I met when I switched from GitHub Pages to nekoweb, so friendly!",
 							"dimden": "It's dimden, the creator of nekoweb, duh.",
 							"jbc": "Nekobox genuinely helped me a lot to get at least a decent sitebox. It's weird that isn't a native nekoweb feature. I already struggle with the CSS on my own website and these people expect me to build one blindly???",
 							"loyaltyfreakmusic": "If it wasn't for this page, I wouldn't have found copyright-free music for my site.",
@@ -111,6 +113,7 @@
 			}
 		},
 		"projects": {
+			"sourceCode": "Source Code",
 			"windows": {
 				"dumpster": {
 					"description": "My personal website hosted on Nekoweb. It will be my little corner of the internet where I'll store all kinds of projects I've made or am currently developing. What you're looking at right now is one of the biggest public projects I have!",
@@ -124,6 +127,10 @@
 				"leafy": {
 					"description": "A simple Discord bot made with discord.js, that's it. Nice and simple. No external services or complicated setup required.",
 					"title": "Project - Leafy"
+				},
+				"autoinput": {
+					"description": "(WUPER W.I.P) A simple native app to automatize inputs from mouse and keyboard.",
+					"title": "Project - AutoInput"
 				}
 			}
 		},
@@ -133,6 +140,7 @@
 					"content": {
 						"audio": "Audio",
 						"backgroundMusic": "Background Music",
+						"musicVolume": "Music volume: {value}%",
 						"soundsEffects": "Sound Effects"
 					},
 					"title": "Audio"
@@ -205,7 +213,7 @@
 						"gta": "Want the heist with the most money of all? Cayo Perico. Want the most annoying heist? Cayo Perico. Want the heist with the most bugs in history? Cayo Perico. I hope GTA 6 doesn't have a Cayo Perico.",
 						"hl": "One of the best series Valve has ever created, though sadly it has very little content. I'll be waiting for a third installment! :D",
 						"hytale": "A lot of people say it's like Minecraft because it has certain aspects of Minecraft, but it's not quite Minecraft because it's missing some things from Minecraft, so it's a little more like Terraria because it has certain aspects of Terraria, but it's not quite Terraria because it's missing some things from Terraria-",
-						"isaac": "There was absolutely no need to make a cover as intense as this one. The game? Same thing. There was absolutely no need to make it so epic.",
+						"isaac": "There was 0 need to make a cover as intense as this one. The game? Same thing. There was 0 need to make it so epic.",
 						"minecraft": "I'm genuinely hyped about Sift, I can't wait any longer. I NEED IT.",
 						"portal1": "You spend 20 minutes staring at a puzzle trying to figure it out...",
 						"portal2": "You spend 20 minutes staring at a puzzle trying to figure it out... This time with a friend!",
