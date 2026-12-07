@@ -89,7 +89,7 @@
 						"notes": {
 							"chantu": "The first person I met when I switched from GitHub Pages to nekoweb, so friendly!",
 							"dimden": "It's dimden, the creator of nekoweb, duh.",
-							"jbc": "Nekobox genuinely helped me a lot to get at least a decent sitebox. It's weird that isn't a native nekoweb feature. I already struggle with the CSS on my own website and these people expect me to build one blindly???",
+							"jbc": "Nekobox realmente me ayudo demasiado para tener un sitebox al menos decente, me parece extraño que eso no sea una función nativa en nekoweb, tengo problemas con el css de mi propia pagina y estos quieren que lo haga a ciegas???",
 							"loyaltyfreakmusic": "If it wasn't for this page, I wouldn't have found copyright-free music for my site.",
 							"nyani58": "WHERE THE HELL AM I???",
 							"slowslushie": "A banner stretching across both the sidebar and the main content area, a sidebar on the left with buttons to switch pages... main content on the right... My website is completely original and definitely not copied from anyone!"
@@ -205,7 +205,7 @@
 		"webmaster": {
 			"windows": {
 				"about-me": {
-					"description": "[i][opacity=50][url=/assets/main/videos/about-me/3-fun-things-about-yourself.mp4]How do people introduce themselves without feeling awkward?[/url][/opacity][/i] [br][/br] Hey! I'm Timmy[opacity=50][u][i][tooltip=Originally a palindrome number. (123-6-321)](1236)[/opacity][/tooltip][/i][/u], a 20-year-old guy living in [url=https://www.youtube.com/watch?v=c5CQgsFJm0c]Uruguay[/url]. [br][/br][br][/br] I'm just another average [u][tooltip=Backend Software Developer... NEEEERD]programmer[/tooltip][/u]. My hobbies revolve around pretty much anything related to technology. Gaming, TV shows, movies, 3D modeling, game development, cybersecurity, homelabbing. I've always been interested in [i]Art[/i], drawing, and turning my creativity into something physical, but I was never very good at those kinds of things, so I ended up sitting in front of a computer typing random words until something magical appears.",
+					"description": "[i][opacity=50][url=/assets/main/videos/about-me/3-fun-things-about-yourself.mp4]¿Cómo hace la gente para presentarse ellos mismos sin sentirse raro?[/url][/opacity][/i] [br][/br] ¡Hey! Soy Timmy[opacity=50][u][i][tooltip=tooltip.pages.webmaster.aboutMe.numbersOrigin](1236)[/opacity][/tooltip][/i][/u], un chabón de 20 años que vive en [url=https://www.youtube.com/watch?v=c5CQgsFJm0c]Uruguay[/url]. [br][/br][br][/br] Simplemente soy otro [u][tooltip=tooltip.pages.webmaster.aboutMe.programmer]programador[/tooltip][/u] más del montón. Mis hobbys se basan en cualquier cosa que tenga que ver relacionado con la tecnología. Gaming, series, películas, modelado en 3D, desarrollo de videojuegos, cyberseguridad, homelabbing. Siempre estuve interesado en el [i]Arte[/i], dibujar y plasmar mi creatividad en algo físico, pero nunca se me dio la mano para todo ese tipos de cosas, así que me quede con la compu escribiendo letras hasta que algo mágico aparezca.",
 					"title": "About Me"
 				},
 				"interest": {
@@ -304,8 +304,9 @@
 				"follow": "Follow Me"
 			},
 			"webmaster": {
-				"list": {
-					"movies": "I wasn't a big fan of watching movies, but I'm watching some lately. \nIf you give me time I will add some later."
+				"aboutMe": {
+					"numbersOrigin": "Originalmente un numero capicua (123-6-321)",
+					"programmer": "Desarrollador de Software Full-Stack... NEEERD."
 				},
 				"profile": {
 					"status": "Click to find out if I am connected right now on Discord or not."
