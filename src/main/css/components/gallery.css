@@ -9,11 +9,14 @@
 .gallery-item {
   position: relative;
   display: inline-block;
-  cursor: pointer;
   transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
   user-select: none;
   margin: 10px 7px;
   border: 2px solid var(--color-foreground);
+  padding: 0;
+  color: inherit;
+  background: none;
+  font: inherit;
 }
 
 .gallery-item:hover {
