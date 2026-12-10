@@ -45,7 +45,7 @@
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^6.0.1",
+    "@stylistic/eslint-plugin": "^6.1.0",
     "@types/mithril": "^2.2.9",
     "@typescript/native": "npm:typescript@^7.0.2",
     "concurrently": "^10.1.0",
