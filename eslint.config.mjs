@@ -6,7 +6,7 @@ import stylistic from "@stylistic/eslint-plugin";
 
 export default defineConfig([
   {
-    ignores: ["public/**", "node_modules/**"]
+    ignores: ["public/**", "node_modules/**", "src/public/elements.css"]
   },
   stylistic.configs.recommended,
   js.configs.recommended,

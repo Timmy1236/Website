@@ -23,11 +23,18 @@ const libraryOptions = {
   external: ["/assets/*"]
 };
 
+const publicOptions = {
+  entryPoints: [{ in: "src/public/elements.css", out: "elements" }],
+  outdir: "public/",
+  bundle: true,
+  minify: true
+};
+
 if (isWatch) {
-  const contexts = await Promise.all([context(mainOptions), context(libraryOptions)]);
+  const contexts = await Promise.all([context(mainOptions), context(libraryOptions), context(publicOptions)]);
   await Promise.all(contexts.map(ctx => ctx.watch()));
   console.log("Watching...");
 }
 else {
-  await Promise.all([build(mainOptions), build(libraryOptions)]);
+  await Promise.all([build(mainOptions), build(libraryOptions), build(publicOptions)]);
 }
