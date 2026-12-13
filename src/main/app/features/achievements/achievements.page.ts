@@ -6,7 +6,7 @@ import { panel } from "../../shared/components/panels.ts";
 
 const AchievementsPage = {
   oncreate() {
-    setCurrentPath(m.route, "achievement");
+    setCurrentPath(m.route);
   },
 
   view: function () {

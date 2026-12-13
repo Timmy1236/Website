@@ -7,7 +7,7 @@ import { panel } from "../../shared/components/panels.ts";
 
 const Page404 = {
   oncreate() {
-    setCurrentPath(m.route, "no-icon");
+    setCurrentPath(m.route);
     onPage404();
   },
 

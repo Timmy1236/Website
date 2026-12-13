@@ -13,7 +13,7 @@ export function refreshDraftFromStorage() {
 export async function confirmSettings(): Promise<void> {
   await saveSettings(draft);
 
-  setCurrentPath(m.route, "settings"); // NOTE: Refrescamos el path en caso que el usuario cambie de idioma.
+  setCurrentPath(m.route); // NOTE: Refrescamos el path en caso que el usuario cambie de idioma.
 }
 
 export async function restartSettings(): Promise<void> {
@@ -21,6 +21,6 @@ export async function restartSettings(): Promise<void> {
     await resetSettings();
     refreshDraftFromStorage();
 
-    setCurrentPath(m.route, "settings"); // NOTE: Refrescamos el path en caso que el usuario cambie de idioma.
+    setCurrentPath(m.route); // NOTE: Refrescamos el path en caso que el usuario cambie de idioma.
   }
 }

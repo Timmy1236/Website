@@ -6,7 +6,7 @@ import { panel } from "../../shared/components/panels.ts";
 
 const Project = {
   oncreate() {
-    setCurrentPath(m.route, "proyect");
+    setCurrentPath(m.route);
   },
 
   view: function () {

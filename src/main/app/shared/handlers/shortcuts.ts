@@ -1,20 +1,10 @@
 import m from "mithril";
 import { handleAudioPause } from "../services/background-music";
-
-// NOTE: No olvidar actualizar esto si se agregan nuevas paginas :3
-const routes: Record<string, string> = {
-  1: "/home",
-  2: "/projects",
-  3: "/webmaster",
-  4: "/contact",
-  5: "/links",
-  6: "/achievements",
-  7: "/configuration"
-};
+import { PAGES } from "../data/pages";
 
 export function initShorcuts() {
   window.addEventListener("keyup", (event) => {
-  // No molestar si el usuario usa Ctrl+X, Alt+X, o... Meta+X?????
+    // No molestar si el CONTROL/ALT/META keys son pulsadas.
     if (event.ctrlKey || event.altKey || event.metaKey) return;
 
     // No activar mientras se interactúa con un control editable.
@@ -31,8 +21,8 @@ export function initShorcuts() {
         break;
     }
 
-    // Cambiar de rutas usando las teclas numéricas, las rutas están arriba!
-    const route = routes[event.key];
-    if (route) m.route.set(route);
+    // Cambiar de pagina si unas de las teclas pulsadas se encuentra como shorcut en PAGES.
+    const route = PAGES.find(p => p.shortcut === event.key);
+    if (route) m.route.set(route.path);
   });
 }

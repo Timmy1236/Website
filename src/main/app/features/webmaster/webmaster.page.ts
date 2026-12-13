@@ -10,7 +10,7 @@ import { createImageOverlay } from "../../shared/components/image-overlay.ts";
 
 const webmasterPage = {
   oncreate() {
-    setCurrentPath(m.route, "user");
+    setCurrentPath(m.route);
   },
 
   view: function () {

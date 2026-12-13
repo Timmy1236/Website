@@ -44,7 +44,7 @@ const Contact = {
   },
 
   oncreate() {
-    setCurrentPath(m.route, "contact");
+    setCurrentPath(m.route);
   },
 
   view: function () {

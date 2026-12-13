@@ -8,7 +8,7 @@ import { addAchievementProgress } from "../../shared/services/achievements.ts";
 
 const Others = {
   oncreate() {
-    setCurrentPath(m.route, "link");
+    setCurrentPath(m.route);
   },
 
   view: function () {

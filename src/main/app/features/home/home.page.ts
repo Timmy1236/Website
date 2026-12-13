@@ -23,7 +23,7 @@ const Home = {
   error: false,
 
   oncreate() {
-    setCurrentPath(m.route, "home");
+    setCurrentPath(m.route);
   },
 
   oninit: function () {

@@ -1,28 +1,7 @@
 import m from "mithril";
 import { getSettings } from "./settings";
-
-const translation: Record<string, Record<string, string>> = {
-  es: {
-    "/home": "Inicio",
-    "/webmaster": "Webmaster",
-    "/projects": "Proyectos",
-    "/links": "Links",
-    "/achievements": "Logros",
-    "/configuration": "Configuración",
-    "/guestbook": "Guestbook",
-    "/contact": "Contacto"
-  },
-  en: {
-    "/home": "Home",
-    "/webmaster": "Webmaster",
-    "/projects": "Projects",
-    "/links": "Links",
-    "/achievements": "Achievements",
-    "/configuration": "Configuration",
-    "/guestbook": "Guestbook",
-    "/contact": "Contact"
-  }
-};
+import { PAGES } from "../data/pages";
+import { getTranslation } from "./i18n-translate";
 
 function changePageIcon(newIconUrl: string) {
   const favicon = document.getElementById("favicon") as HTMLLinkElement;
@@ -32,11 +11,12 @@ function changePageIcon(newIconUrl: string) {
   }
 }
 
-export function setCurrentPath(path: m.Route, icon: string) {
+export function setCurrentPath(path: m.Route) {
   const current = path.get();
   const { language } = getSettings();
+  const page = PAGES.find(u => u.path === current);
 
-  document.title = (translation[language][current] ?? "Website") + " - Timmy";
+  document.title = (getTranslation(`path.${page?.path.slice(1)}`) ?? "Website") + " - Timmy";
   document.documentElement.lang = language;
-  changePageIcon(`/assets/main/images/icons/utils/${icon}.png`);
+  changePageIcon(`/assets/main/images/icons/utils/${page?.icon}.png`);
 }

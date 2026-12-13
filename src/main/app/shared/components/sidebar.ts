@@ -1,6 +1,7 @@
 import m from "mithril";
 import { getSettings } from "../services/settings";
 import { getTranslation } from "../services/i18n-translate";
+import { PAGES } from "../data/pages";
 
 let isTransitioning = false;
 let currentPath: string;
@@ -66,13 +67,7 @@ export default {
           ]),
           m(".panel-content", [
             m(".sidebar-buttons-container", [
-              navBtn("sidebar.navigation.buttons.home", "/home", "home"),
-              navBtn("sidebar.navigation.buttons.projects", "/projects", "proyect"),
-              navBtn("sidebar.navigation.buttons.webmaster", "/webmaster", "user"),
-              navBtn("sidebar.navigation.buttons.contact", "/contact", "contact"),
-              navBtn("sidebar.navigation.buttons.links", "/links", "link"),
-              navBtn("sidebar.navigation.buttons.achievements", "/achievements", "achievement"),
-              navBtn("sidebar.navigation.buttons.configuration", "/configuration", "settings")
+              PAGES.map(page => page.visible === true ? navBtn(`path.${page.path.slice(1)}`, page.path, page.icon) : null)
             ])
           ])
         ])

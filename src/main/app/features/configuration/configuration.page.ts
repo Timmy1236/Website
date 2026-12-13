@@ -66,7 +66,7 @@ const ConfigurationPage = {
   },
 
   oncreate() {
-    setCurrentPath(m.route, "settings");
+    setCurrentPath(m.route);
     m.redraw();
   },
 
