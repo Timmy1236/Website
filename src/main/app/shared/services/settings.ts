@@ -48,6 +48,9 @@ const BACKGROUNDS = ["none", "css", "webgl"];
 export async function initSettings(): Promise<void> {
   if (!_checkVersion()) {
     _writeDefaultSettings();
+
+    currentSettings = _loadSettingsStorage();
+    await _applySettings();
   }
   else {
     currentSettings = _loadSettingsStorage();
