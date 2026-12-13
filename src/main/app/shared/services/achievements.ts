@@ -1,5 +1,6 @@
 import { showToast } from "../components/toast";
 import { cLog } from "../utils/clog";
+import { getTranslation } from "../services/i18n-translate.ts";
 
 export interface AchievementDefinition {
   id: string
@@ -113,7 +114,7 @@ export function unlockAchievement(id: string): void {
   saveAchievements(saved);
 
   if (achievement.notify) {
-    showToast({ type: "achievement", playSound: true, name: achievement.name, desc: achievement.description });
+    showToast({ type: "achievement", playSound: true, name: getTranslation(achievement.name), desc: getTranslation(achievement.description) });
   }
 
   cLog("INFO", "Achievements Logic", `Logro: '${id}' desbloqueado!`);
