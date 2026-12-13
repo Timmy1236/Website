@@ -57,14 +57,15 @@
   --button-border: 2px rgb(0 0 0 / 40%) solid;
 
   /* Banner */
-  --banner-image: url("/assets/main/images/banners/purple.png");
+  --banner-image: url("/assets/main/images/banners/votv.png");
+  --banner-tint: #433f55;
 
   /* Mouse */
   --normal-mouse-image: url("/assets/main/images/mouse/purple-normal.png");
   --hover-mouse-image: url("/assets/main/images/mouse/purple-hover.png");
 
   /* Background */
-  --bg-image: url("/assets/main/images/backgrounds/purple.png");
+  --bg-image: repeating-conic-gradient(var(--color-foreground) 0% 25%, var(--color-background) 0% 50%);
   --bg-color: var(--color-background);
 }
 
@@ -90,14 +91,15 @@
   --button-border: 2px rgb(0 0 0 / 40%) solid;
 
   /* Banner */
-  --banner-image: url("/assets/main/images/banners/green.png");
+  --banner-image: url("/assets/main/images/banners/votv.png");
+  --banner-tint: #40916c;
 
   /* Mouse */
   --normal-mouse-image: url("/assets/main/images/mouse/green-normal.png");
   --hover-mouse-image: url("/assets/main/images/mouse/green-hover.png");
 
   /* Background */
-  --bg-image: url("/assets/main/images/backgrounds/green.png");
+  --bg-image: repeating-conic-gradient(var(--color-foreground) 0% 25%, var(--color-background) 0% 50%);
   --bg-color: var(--color-background);
 }
 
@@ -123,14 +125,15 @@
   --button-border: 2px rgb(0 0 0 / 40%) solid;
 
   /* Banner */
-  --banner-image: url("/assets/main/images/banners/nocolor.png");
+  --banner-image: url("/assets/main/images/banners/votv.png");
+  --banner-tint: #2c2c2c;
 
   /* Mouse */
   --normal-mouse-image: url("/assets/main/images/mouse/nocolor-normal.png");
   --hover-mouse-image: url("/assets/main/images/mouse/nocolor-hover.png");
 
   /* Background */
-  --bg-image: url("/assets/main/images/backgrounds/dark.png");
+  --bg-image: repeating-conic-gradient(var(--color-foreground) 0% 25%, var(--color-background) 0% 50%);
   --bg-color: var(--color-background);
 }
 
@@ -200,13 +203,14 @@
   --button-border: 2px solid #fbfbfb85;
 
   /* Banner */
-  --banner-image: url("/assets/main/images/banners/omori-darkspace.gif");
+  --banner-image: url("/assets/main/images/banners/darkspace.gif");
+  --banner-tint: transparent;
 
   /* Mouse */
   --normal-mouse-image: url("/assets/main/images/mouse/nocolor-normal.png");
   --hover-mouse-image: url("/assets/main/images/mouse/nocolor-hover.png");
 
   /* Background */
-  --bg-image: url("/assets/main/images/backgrounds/omori.jpg");
+  --bg-image: url("/assets/main/images/backgrounds/darkspace.png");
   --bg-color: var(--color-background);
 }

@@ -17,7 +17,9 @@
 .banner-bg {
   width: 100%;
   height: 100%;
-  background-image: var(--banner-image);
+  background-image: linear-gradient(var(--banner-tint), var(--banner-tint)), var(--banner-image);
+  background-blend-mode: color, normal;
+  filter: brightness(80%);
   background-size: cover;
   background-position: center;
 }
