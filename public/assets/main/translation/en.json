@@ -255,16 +255,6 @@
 			"title": "Library"
 		},
 		"navigation": {
-			"buttons": {
-				"achievements": "Achievements",
-				"configuration": "Configuration",
-				"contact": "Contact",
-				"guestbook": "Guestbook",
-				"home": "Home",
-				"links": "Links",
-				"projects": "Projects",
-				"webmaster": "Webmaster"
-			},
 			"title": "Navigation"
 		}
 	},
@@ -313,5 +303,14 @@
 				}
 			}
 		}
+	},
+	"path": {
+		"achievements": "Logros",
+		"configuration": "Configuración",
+		"contact": "Contacto",
+		"home": "Inicio",
+		"links": "Links",
+		"projects": "Proyectos",
+		"webmaster": "Webmaster"
 	}
 }
