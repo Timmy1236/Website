@@ -17,6 +17,16 @@ interface PanelAttrs {
   content?: m.Children
 }
 
+function panelHeader(title: string, onToggle: () => void, onClose: () => void) {
+  return m(".panel-header", [
+    m("h1", title),
+    m(".panel-controls", [
+      m("button.panel-button", { tabindex: "-1", onclick: onToggle }, "―"),
+      m("button.panel-button", { tabindex: "-1", onclick: onClose }, "X")
+    ])
+  ]);
+}
+
 export const TabPanel: m.ClosureComponent<TabPanelAttrs> = () => {
   let activeTab = 0;
   let closed = false;
@@ -34,19 +44,15 @@ export const TabPanel: m.ClosureComponent<TabPanelAttrs> = () => {
       return m(".panel-frame", { class: collapsed ? "collapsed" : "" }, [
         m(".panel.tabs", [
           // HEADER
-          m(".panel-header", [
-            m("h1", title),
-            m(".panel-controls", [
-              m("button.panel-button", { tabindex: "-1", onclick: () => { collapsed = !collapsed; } }, "―"),
-              m("button.panel-button", { tabindex: "-1", onclick: () => { closed = true; } }, "X")
-            ])
-          ]),
+          panelHeader(title, () => { collapsed = !collapsed; }, () => { closed = true; }),
+
           // TABS BAR
           m(".panel-tabs", { class: collapsed ? "collapsed" : "" },
             tabs.map((tab, index) =>
               m("button.panel-tab", { class: [activeTab === index ? "active" : "", collapsed ? "collapsed" : ""].filter(Boolean).join(" "), onclick: () => { activeTab = index; } }, tab.label)
             )
           ),
+
           // CONTENT
           m(".panel-content.tabs", { class: collapsed ? "collapsed" : "" }, [tabs[activeTab]?.content?.(), outTab || null])
         ])
@@ -67,13 +73,8 @@ export const panel: m.ClosureComponent<PanelAttrs> = () => {
       return m(".panel-frame", { class: collapsed ? "collapsed" : "" }, [
         m(".panel", [
           // HEADER
-          m(".panel-header", [
-            m("h1", title),
-            m(".panel-controls", [
-              m("button.panel-button", { tabindex: "-1", onclick: () => { collapsed = !collapsed; } }, "―"),
-              m("button.panel-button", { tabindex: "-1", onclick: () => { closed = true; } }, "X")
-            ])
-          ]),
+          panelHeader(title, () => { collapsed = !collapsed; }, () => { closed = true; }),
+
           // CONTENT
           m(".panel-content", { class: collapsed ? "collapsed" : "" }, [content])
         ])
