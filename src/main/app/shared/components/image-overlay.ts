@@ -65,10 +65,9 @@ export function createImageOverlay(details: ImageOverlayDetails | string, alt = 
 
   document.addEventListener("keydown", onKeyDown);
 
-  // Insertar el cuadro en la página y enfocar el botón de cierre.
+  // Insertar el cuadro en la página.
   overlay.append(closeButton, content);
   document.body.appendChild(overlay);
-  closeButton.focus();
 }
 
 /** Crea el contenedor que agrupa la imagen y el panel de información. */
