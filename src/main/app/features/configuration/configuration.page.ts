@@ -5,6 +5,10 @@ import { TabPanel } from "../../shared/components/panels.ts";
 import { isUnlocked } from "../../shared/services/achievements.ts";
 import { setCurrentPath } from "../../shared/services/dynamic-meta.ts";
 
+type CheckKey = "staticEffect" | "vignetteEffect" | "backgroundMusic" | "soundsEffects";
+type RadioKey = "theme" | "background" | "sidebarPosition";
+interface RadioOption { value: string, image: string, label: string, unlocked?: () => boolean }
+
 const themes = [
   {
     value: "simple-purple",
@@ -60,6 +64,26 @@ const sidebar = [
   }
 ];
 
+function checkbox(key: CheckKey, labelKey: string, id: string = key) {
+  return m(".option", [
+    m("input", { type: "checkbox", id, checked: draft[key], onchange: (e: Event) => { draft[key] = (e.target as HTMLInputElement).checked; } }),
+    m("label", { for: id }, getTranslation(labelKey))
+  ]);
+}
+
+function radioGroup(titleKey: string, key: RadioKey, options: RadioOption[]) {
+  return m(".settings-group", [
+    m("h2.group-title", getTranslation(titleKey)),
+    m(".option-list", options.filter(o => !o.unlocked || o.unlocked()).map(o =>
+      m("label.option-list-item", [
+        m("input", { type: "radio", name: key, value: o.value, checked: draft[key] === o.value, onchange: () => { draft[key] = o.value; } }),
+        m("img.option-list-item-image", { src: o.image, alt: "" }),
+        m("p.option-list-item-text", getTranslation(o.label))
+      ])
+    ))
+  ]);
+}
+
 const ConfigurationPage = {
   oninit() {
     refreshDraftFromStorage();
@@ -80,93 +104,13 @@ const ConfigurationPage = {
             content: () => m("div", [
               m(".settings-group", [
                 m("h2.group-title", getTranslation("main.settings.sub-windows.visual.content.visual-effects.title")),
-                m(".option", [
-                  m("input", {
-                    type: "checkbox", id: "static-effect", checked: draft.staticEffect,
-                    onchange: (e: Event) => { draft.staticEffect = (e.target as HTMLInputElement).checked; }
-                  }),
-                  m("label", { for: "static-effect" }, getTranslation("main.settings.sub-windows.visual.content.visual-effects.options.static"))
-                ]),
-
-                m(".option", [
-                  m("input", {
-                    type: "checkbox", id: "vignette-effect", checked: draft.vignetteEffect,
-                    onchange: (e: Event) => { draft.vignetteEffect = (e.target as HTMLInputElement).checked; }
-                  }),
-                  m("label", { for: "vignette-effect" }, getTranslation("main.settings.sub-windows.visual.content.visual-effects.options.vignette"))
-                ])
+                checkbox("staticEffect", "main.settings.sub-windows.visual.content.visual-effects.options.static", "static-effect"),
+                checkbox("vignetteEffect", "main.settings.sub-windows.visual.content.visual-effects.options.vignette", "vignette-effect")
               ]),
 
-              m(".settings-group", [
-                m("h2.group-title", getTranslation("main.settings.sub-windows.visual.content.themes.title")),
-
-                m(".option-list", themes
-                  .filter(theme => !theme.unlocked || theme.unlocked())
-                  .map(theme =>
-                    m("label.option-list-item", [
-                      m("input", {
-                        type: "radio",
-                        name: "theme",
-                        value: theme.value,
-                        checked: draft.theme === theme.value,
-                        onchange: (e: Event) => { draft.theme = (e.target as HTMLInputElement).value; }
-                      }),
-
-                      m("img.option-list-item-image", {
-                        src: theme.image
-                      }),
-
-                      m("p.option-list-item-text", getTranslation(theme.label))
-                    ])
-                  )
-                )
-              ]),
-
-              m(".settings-group", [
-                m("h2.group-title", getTranslation("main.settings.sub-windows.visual.content.background.title")),
-
-                m(".option-list", background.map(background =>
-                  m("label.option-list-item", [
-                    m("input", {
-                      type: "radio",
-                      name: "background",
-                      value: background.value,
-                      checked: draft.background === background.value,
-                      onchange: (e: Event) => { draft.background = (e.target as HTMLInputElement).value; }
-                    }),
-
-                    m("img.option-list-item-image", {
-                      src: background.image
-                    }),
-
-                    m("p.option-list-item-text", getTranslation(background.label))
-                  ])
-                )
-                )
-              ]),
-
-              m(".settings-group", [
-                m("h2.group-title", getTranslation("main.settings.sub-windows.visual.content.sidebar.title")),
-
-                m(".option-list", sidebar.map(sidebar =>
-                  m("label.option-list-item", [
-                    m("input", {
-                      type: "radio",
-                      name: "sidebar",
-                      value: sidebar.value,
-                      checked: draft.sidebarPosition === sidebar.value,
-                      onchange: (e: Event) => { draft.sidebarPosition = (e.target as HTMLInputElement).value; }
-                    }),
-
-                    m("img.option-list-item-image", {
-                      src: sidebar.image
-                    }),
-
-                    m("p.option-list-item-text", getTranslation(sidebar.label))
-                  ])
-                )
-                )
-              ])
+              radioGroup("main.settings.sub-windows.visual.content.themes.title", "theme", themes),
+              radioGroup("main.settings.sub-windows.visual.content.background.title", "background", background),
+              radioGroup("main.settings.sub-windows.visual.content.sidebar.title", "sidebarPosition", sidebar)
             ])
           },
           {
@@ -174,13 +118,7 @@ const ConfigurationPage = {
             content: () => m(".settings-group", [
               m("h2.group-title", getTranslation("main.settings.sub-windows.audio.content.audio")),
 
-              m(".option", [
-                m("input", {
-                  type: "checkbox", id: "background-music-toggle", checked: draft.backgroundMusic,
-                  onchange: (e: Event) => { draft.backgroundMusic = (e.target as HTMLInputElement).checked; }
-                }),
-                m("label", { for: "background-music-toggle" }, getTranslation("main.settings.sub-windows.audio.content.backgroundMusic"))
-              ]),
+              checkbox("backgroundMusic", "main.settings.sub-windows.audio.content.backgroundMusic", "background-music-toggle"),
 
               m(".option.music-volume-option", [
                 m("input.music-volume-slider", {
@@ -190,13 +128,7 @@ const ConfigurationPage = {
                 m("label", { for: "music-volume-slider" }, getTranslation("main.settings.sub-windows.audio.content.musicVolume").replace("{value}", String(draft.musicVolume)))
               ]),
 
-              m(".option", [
-                m("input", {
-                  type: "checkbox", id: "sound-effects-toggle", checked: draft.soundsEffects,
-                  onchange: (e: Event) => { draft.soundsEffects = (e.target as HTMLInputElement).checked; }
-                }),
-                m("label", { for: "sound-effects-toggle" }, getTranslation("main.settings.sub-windows.audio.content.soundsEffects"))
-              ])
+              checkbox("soundsEffects", "main.settings.sub-windows.audio.content.soundsEffects", "sound-effects-toggle")
             ])
           },
           {
