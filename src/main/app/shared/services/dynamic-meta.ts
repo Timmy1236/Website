@@ -15,8 +15,9 @@ export function setCurrentPath(path: m.Route) {
   const current = path.get();
   const { language } = getSettings();
   const page = PAGES.find(u => u.path === current);
+  const title = page ? getTranslation(`path.${page.path.slice(1)}`) : "Website";
 
-  document.title = (getTranslation(`path.${page?.path.slice(1)}`) ?? "Website") + " - Timmy";
+  document.title = `${title} - Timmy`;
   document.documentElement.lang = language;
   changePageIcon(`/assets/main/images/icons/utils/${page?.icon}.png`);
 }
