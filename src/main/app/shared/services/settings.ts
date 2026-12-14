@@ -1,6 +1,6 @@
 import { initializeWebGLBackground, type WebGLBackground } from "../components/background-shader";
 import { cLog } from "../utils/clog";
-import { disableAutoplay, enableAutoplay } from "./background-music";
+import { disableAutoplay, enableAutoplay, setMusicVolume } from "./background-music";
 import { loadTranslations } from "./i18n-translate";
 import { disableSoundEffects, enableSoundEffects } from "./sound-effects";
 
@@ -67,8 +67,13 @@ async function _applySettings(): Promise<void> {
   _createElement(VIGNETTE_EFFECT_ID, currentSettings.vignetteEffect);
   _applyBackground(currentSettings.background);
 
-  if (currentSettings.backgroundMusic) enableAutoplay();
-  else disableAutoplay();
+  if (currentSettings.backgroundMusic) {
+    enableAutoplay();
+    setMusicVolume(currentSettings.musicVolume);
+  }
+  else {
+    disableAutoplay();
+  }
 
   if (currentSettings.soundsEffects) enableSoundEffects();
   else disableSoundEffects();

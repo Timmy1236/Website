@@ -35,6 +35,10 @@ export function disableAutoplay() {
   audio.load();
 }
 
+export function setMusicVolume(volume: number) {
+  audio.volume = volume / 100;
+}
+
 function _startPlayback() {
   if (!enabled || manuallyPaused) return;
   cLog("INFO", "AutoPlay", "Click detectado, comenzando reproducción de música.");
