@@ -194,7 +194,7 @@ export function setSoundsPause(pause: boolean) {
   if (pause) {
     _disconnectAudioEvents();
   }
-  else {
+  else if (enabled && audioContext) {
     _connectAudioEvents();
   }
 }
