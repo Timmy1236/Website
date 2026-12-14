@@ -12,23 +12,20 @@ export interface Data {
   discord_status: string
 }
 
-let lastCheckTime = new Date();
-let time: Date;
-let fristCheck: boolean;
+let lastCheck = 0;
+let time;
 
 export async function loadStatus() {
   time = new Date();
-  const lastCheck = ((time.getTime() - lastCheckTime.getTime()) / 60000);
 
-  if ((lastCheck >= 1) || fristCheck !== true) {
-    fristCheck = true;
-    lastCheckTime = new Date();
+  if (((time.getTime() - lastCheck) / 10000) >= 1) {
+    lastCheck = Date.now();
 
     cLog("INFO", "Discord", "Obteniendo status de Discord.");
     _getStatus();
   }
   else {
-    cLog("INFO", "Discord", "Intento de obtener el status de Discord cuando no paso mas de un minuto.");
+    cLog("ADVERTENCIA", "Discord", "Intento de obtener el status de Discord sin esperar antes.");
     showToast({ type: "info", playSound: true, name: getTranslation("toast.pages.webmaster.status.title"), desc: getTranslation("toast.pages.webmaster.status.desc") });
   }
 }
