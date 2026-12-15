@@ -3,6 +3,8 @@ import { getSettings } from "../services/settings";
 import { getTranslation } from "../services/i18n-translate";
 import { PAGES } from "../data/pages";
 
+const reducedMotions = window.matchMedia("(prefers-reduced-motion: reduce)");
+
 let isTransitioning = false;
 let currentPath: string;
 
@@ -33,18 +35,24 @@ function _navigate(path: string) {
   const mainColumn = document.querySelector(".content-column");
   if (!mainColumn) return;
 
-  isTransitioning = true;
+  if (!reducedMotions.matches) {
+    isTransitioning = true;
 
-  mainColumn.classList.add("exit");
-  setTimeout(() => {
+    mainColumn.classList.add("exit");
+    setTimeout(() => {
+      m.route.set(path);
+      currentPath = "";
+
+      requestAnimationFrame(() => {
+        mainColumn.classList.remove("exit");
+        isTransitioning = false;
+      });
+    }, 350);
+  }
+  else {
     m.route.set(path);
     currentPath = "";
-
-    requestAnimationFrame(() => {
-      mainColumn.classList.remove("exit");
-      isTransitioning = false;
-    });
-  }, 350);
+  }
 }
 
 function _libraryButtons() {
