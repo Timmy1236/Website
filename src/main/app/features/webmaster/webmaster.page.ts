@@ -5,8 +5,46 @@ import { parseBBCode } from "../../shared/utils/bbcode.ts";
 import { getTranslation } from "../../shared/services/i18n-translate.ts";
 import { click } from "./webmaster.profile-clicker.ts";
 import { panel } from "../../shared/components/panels.ts";
-import { gamesCover, moviesCover, seriesCover, tagInfra, tagLanguages, tagSoftware } from "./webmaster.list.ts";
 import { createImageOverlay } from "../../shared/components/image-overlay.ts";
+
+interface Tag {
+  text: string
+  icon: string
+}
+
+interface Cover {
+  title: string
+  cover: string
+  coverPreview: string
+  fact?: string
+}
+
+const tag = (text: string): Tag => ({
+  text,
+  icon: `/assets/main/images/pages/webmaster/icons/${text.toLowerCase()}.svg`
+});
+
+const cover = (category: string, name: string, title: string): Cover => ({
+  title,
+  cover: `/assets/main/images/pages/webmaster/covers/${category}/${name}.webp`,
+  coverPreview: `/assets/main/images/pages/webmaster/covers/${category}/preview_${name}.webp`,
+  fact: `main.webmaster.windows.interest.${category}.${name}`
+});
+
+function tagList(tags: Tag[]) {
+  return m(".scroll-tag-container", tags.map(item =>
+    m(".tag", [m("img", { src: item.icon, alt: "" }), m("span", item.text)])
+  ));
+}
+
+function coverGallery(covers: Cover[], altText: string) {
+  return m(".gallery-container", { style: "--gallery-width: 100; --gallery-height: 150;" }, covers.map(item =>
+    m("button.gallery-item", {
+      type: "button",
+      onclick: () => createImageOverlay({ image: item.cover, title: item.title, description: item.fact, previewWidth: 600 })
+    }, m("img.gallery-image", { src: item.coverPreview, alt: `${altText}: ${item.title}` }))
+  ));
+}
 
 const webmasterPage = {
   oncreate() {
@@ -57,23 +95,13 @@ const webmasterPage = {
         title: getTranslation("main.webmaster.windows.tech-stack.title"),
         content: [
           m("h2", getTranslation("main.webmaster.windows.tech-stack.list.languages")),
-          m(".scroll-tag-container", [
-            tagLanguages.map(tag =>
-              m(".tag", [m("img", { src: tag.icon, alt: "" }), m("span", tag.text)])
-            )
-          ]),
+          tagList([tag("TypeScript"), tag("JavaScript"), tag("HTML"), tag("CSS"), tag("Java"), tag("CSharp"), tag("GDScript"), tag("Python"), tag("Lua")]),
+
           m("h2", getTranslation("main.webmaster.windows.tech-stack.list.infra")),
-          m(".scroll-tag-container", [
-            tagInfra.map(tag =>
-              m(".tag", [m("img", { src: tag.icon, alt: "" }), m("span", tag.text)])
-            )
-          ]),
+          tagList([tag("RedHat"), tag("Debian"), tag("MySQL"), tag("MariaDB"), tag("SQLite")]),
+
           m("h2", getTranslation("main.webmaster.windows.tech-stack.list.software")),
-          m(".scroll-tag-container", [
-            tagSoftware.map(tag =>
-              m(".tag", [m("img", { src: tag.icon, alt: "" }), m("span", tag.text)])
-            )
-          ])
+          tagList([tag("Godot"), tag("Blender"), tag("Krita"), tag("Aseprite")])
         ]
       }),
 
@@ -81,29 +109,13 @@ const webmasterPage = {
         title: getTranslation("main.webmaster.windows.interest.title"),
         content: [
           m("h2", getTranslation("main.webmaster.windows.interest.list.games")),
-          m(".gallery-container", { style: "--gallery-width: 100; --gallery-height: 150;" }, [
-            gamesCover.map(cover =>
-              m("a.gallery-item", { onclick: (e: MouseEvent) => { e.preventDefault(); createImageOverlay({ image: cover.cover, title: cover.title, description: cover.fact, previewWidth: 600 }); } }, [
-                m("img.gallery-image", { src: cover.coverPreview, alt: `A clickable cover art image for the game: ${cover.title}` })
-              ])
-            )
-          ]),
+          coverGallery([cover("games", "votv", "Voices of The Void"), cover("games", "minecraft", "Minecraft"), cover("games", "hytale", "Hytale"), cover("games", "terraria", "Terraria"), cover("games", "warframe", "Warframe"), cover("games", "roblox", "Roblox"), cover("games", "isaac", "The Binding of Isaac Rebrith"), cover("games", "hl2", "Half-Life 2"), cover("games", "tf2", "Team Fortress 2"), cover("games", "portal1", "Portal"), cover("games", "portal2", "Portal 2"), cover("games", "scp", "SCP"), cover("games", "gtav", "Grand Theft Auto V")], "A clickable cover art image for the game"),
+
           m("h2", getTranslation("main.webmaster.windows.interest.list.series")),
-          m(".gallery-container", { style: "--gallery-width: 100; --gallery-height: 150;" }, [
-            seriesCover.map(cover =>
-              m("a.gallery-item", { onclick: (e: MouseEvent) => { e.preventDefault(); createImageOverlay({ image: cover.cover, title: cover.title, description: cover.fact, previewWidth: 600 }); } }, [
-                m("img.gallery-image", { src: cover.coverPreview, alt: `A clickable cover art image for the serie: ${cover.title}` })
-              ])
-            )
-          ]),
-          m("h2", { "data-tooltip": "tooltip.pages.webmaster.list.movies" }, getTranslation("main.webmaster.windows.interest.list.movies")),
-          m(".gallery-container", { style: "--gallery-width: 100; --gallery-height: 150;" }, [
-            moviesCover.map(cover =>
-              m("a.gallery-item", { onclick: (e: MouseEvent) => { e.preventDefault(); createImageOverlay({ image: cover.cover, title: cover.title, description: cover.fact, previewWidth: 600 }); } }, [
-                m("img.gallery-image", { src: cover.coverPreview, alt: `A clickable cover art image for the movie: ${cover.title}` })
-              ])
-            )
-          ])
+          coverGallery([cover("series", "tres-acordes", "Tres Acordes"), cover("series", "smiling-friends", "Smiling Friends"), cover("series", "tadc", "The Amazing Digital Circus"), cover("series", "salad-fingers", "Salad Fingers"), cover("series", "madness-combat", "Madness Combat"), cover("series", "black-mirror", "Black Mirror")], "A clickable cover art image for the serie"),
+
+          m("h2", getTranslation("main.webmaster.windows.interest.list.movies")),
+          coverGallery([cover("movies", "hail-mary", "Project Hail Mary"), cover("movies", "interstellar", "Interstellar"), cover("movies", "chappie", "Chappie")], "A clickable cover art image for the movie")
         ]
       })
     ]);
