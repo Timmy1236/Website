@@ -1,10 +1,16 @@
 import m from "mithril";
-import { neighborSites, likesSite } from "./links.buttons.list.ts";
+import { neighborSites, likesSite, ButtonSite } from "./links.buttons.list.ts";
 import { createImageOverlay } from "../../shared/components/image-overlay.ts";
 import { setCurrentPath } from "../../shared/services/dynamic-meta.ts";
 import { getTranslation } from "../../shared/services/i18n-translate.ts";
 import { panel } from "../../shared/components/panels.ts";
 import { addAchievementProgress } from "../../shared/services/achievements.ts";
+
+function openSite(e: MouseEvent, site: ButtonSite) {
+  e.preventDefault();
+  createImageOverlay({ image: site.preview, title: site.owner, description: site.note, link: site.url, previewWidth: 850 });
+  addAchievementProgress("explorer", 1);
+}
 
 const Others = {
   oncreate() {
@@ -19,16 +25,8 @@ const Others = {
           m("h2", getTranslation("main.links.windows.button-wall.content.neighbors")),
           m(".website-buttons",
             neighborSites.map(site =>
-              m("a", {
-                "data-tooltip": site.tooltip ? site.tooltip : null,
-                href: site.url,
-                onclick: (e: MouseEvent) => {
-                  e.preventDefault();
-                  createImageOverlay({ image: site.preview, title: site.owner, description: site.note, link: site.url, previewWidth: 850 });
-                  addAchievementProgress("explorer", 1);
-                }
-              },
-              m("img", { src: site.button, alt: `A decorative, clickable button 88x31px that will take you to the user's page: ${site.owner}`, loading: "eager", fetchpriority: "high", decoding: "async", width: 88, height: 31 })
+              m("a", { href: site.url, onclick: (e: MouseEvent) => openSite(e, site) },
+                m("img", { src: site.button, alt: `A decorative, clickable button 88x31px that will take you to the user's page: ${site.owner}` })
               )
             )
           ),
@@ -36,16 +34,8 @@ const Others = {
           m("h2", getTranslation("main.links.windows.button-wall.content.likes")),
           m(".website-buttons",
             likesSite.map(site =>
-              m("a", {
-                "data-tooltip": site.tooltip ? site.tooltip : null,
-                href: site.url,
-                onclick: (e: MouseEvent) => {
-                  e.preventDefault();
-                  createImageOverlay({ image: site.preview, title: site.owner, description: site.note, link: site.url, previewWidth: 850 });
-                  addAchievementProgress("explorer", 1);
-                }
-              },
-              m("img", { src: site.button, alt: `A decorative, clickable button 88x31px that will take you to the user's page: ${site.owner}` })
+              m("a", { href: site.url, onclick: (e: MouseEvent) => openSite(e, site) },
+                m("img", { src: site.button, alt: `A decorative, clickable button 88x31px that will take you to the user's page: ${site.owner}` })
               )
             )
           ),
