@@ -63,7 +63,6 @@
   transform: scale(1.3);
 }
 
-/* Scrollers */
 .scroll-tag-container {
   display: flex;
   overflow: auto;
@@ -71,13 +70,6 @@
   white-space: nowrap;
   padding: 10px;
 }
-
-.scroll-tag-container .cover:not(:last-child) {
-  margin-right: 15px;
-}
-
-/* Scrollers */
-
 
 .tag {
   display: flex;

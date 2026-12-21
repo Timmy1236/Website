@@ -3,7 +3,6 @@
 @import url("./base/themes.css");
 @import url("./base/animations.css");
 @import url("./base/elements.css");
-@import url("./base/utilities.css");
 
 /* Layout */
 @import url("./layout/container.css");
