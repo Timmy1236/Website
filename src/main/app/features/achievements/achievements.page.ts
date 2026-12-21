@@ -18,7 +18,7 @@ const AchievementsPage = {
         content: m(".achievements-list",
           list.map((achievement: AchievementDefinition) =>
             m(".achievement-card", { class: achievement.unlocked ? "unlocked" : "" }, [
-              m("img.achievement-icon", { src: achievement.image }),
+              m("img.achievement-icon", { src: achievement.secret && !achievement.unlocked ? "/assets/main/images/pages/achievements/secret.webp" : achievement.image }),
               m(".achievement-info", [
                 m("h2.achievement-name", achievement.secret && !achievement.unlocked ? getTranslation("achievements.secretName") : getTranslation(achievement.name)),
                 m("p.achievement-desc", achievement.secret && !achievement.unlocked ? getTranslation("achievements.secretDescription") : getTranslation(achievement.description)),
