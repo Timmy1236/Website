@@ -1,4 +1,4 @@
-@media (width <= 900px) {
+@media (width <=900px) {
   .container {
     padding: 12px 20px;
   }
@@ -27,7 +27,7 @@
   }
 }
 
-@media (width <= 600px) {
+@media (width <=600px) {
   .container {
     padding: 8px;
   }

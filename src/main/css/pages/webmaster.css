@@ -8,7 +8,7 @@
 .profile-header {
   display: flex;
   align-items: center;
-	justify-content: space-around;
+  justify-content: space-around;
   flex-direction: column;
 }
 
@@ -26,7 +26,7 @@
 .profile-status {
   font-size: var(--text-size-small);
   text-align: center;
-	text-decoration: underline;
+  text-decoration: underline;
 }
 
 .profile-avatar {
@@ -66,8 +66,8 @@
 /* Scrollers */
 .scroll-tag-container {
   display: flex;
-  overflow:auto;
-  overflow-y:hidden;
+  overflow: auto;
+  overflow-y: hidden;
   white-space: nowrap;
   padding: 10px;
 }
@@ -75,6 +75,7 @@
 .scroll-tag-container .cover:not(:last-child) {
   margin-right: 15px;
 }
+
 /* Scrollers */
 
 

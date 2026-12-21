@@ -10,7 +10,7 @@
   --panel-header-margin: 0px;
   --panel-header-padding: 0 2px 0 4px;
   --panel-content-padding: 6.5px 8px;
-  
+
   /* Text */
   --text-shadow: 2px 2px 0px rgb(0 0 0 / 30%);
   --text-size-xl: clamp(1.25rem, 2.5vw + 0.25rem, 3rem);

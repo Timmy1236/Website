@@ -17,7 +17,10 @@ body {
   text-shadow: var(--text-shadow);
 }
 
-p, label, a, span  {
+p,
+label,
+a,
+span {
   font-size: var(--text-size-medium);
   color: var(--color-text);
 }
@@ -33,11 +36,15 @@ a:hover {
 }
 
 /* Cursor */
-body, label {
+body,
+label {
   cursor: var(--normal-mouse-image), auto;
 }
 
-button:hover, a:hover, input:hover, label:hover {
+button:hover,
+a:hover,
+input:hover,
+label:hover {
   cursor: var(--hover-mouse-image), pointer;
 }
 

@@ -81,8 +81,8 @@
   pointer-events: all;
 }
 
-.image-overlay-section-frame > .image-overlay-main-wrap,
-.image-overlay-section-frame > .image-overlay-info-panel {
+.image-overlay-section-frame>.image-overlay-main-wrap,
+.image-overlay-section-frame>.image-overlay-info-panel {
   width: 100%;
   height: 100%;
   box-sizing: border-box;

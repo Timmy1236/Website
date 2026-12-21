@@ -23,7 +23,7 @@
   transform: scale(calc(1 + (10 / var(--gallery-width))));
   box-shadow: var(--button-hover-shadow);
   filter: brightness(110%);
-} 
+}
 
 .gallery-image {
   width: calc(var(--gallery-width) * 1px);

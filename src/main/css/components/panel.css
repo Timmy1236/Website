@@ -24,7 +24,6 @@
 
 .panel-header h1 {
   color: var(--color-text);
-  /* Shh. */
   margin-bottom: 1px;
   margin-top: -1px;
   font-size: var(--text-size-medium);
@@ -85,18 +84,18 @@
   grid-template-columns: 1fr;
 }
 
-.panel-grid-2 > .panel-frame {
+.panel-grid-2>.panel-frame {
   height: 100%;
   display: flex;
 }
 
-.panel-grid-2 > .panel-frame > .panel {
+.panel-grid-2>.panel-frame>.panel {
   flex: 1;
   display: flex;
   flex-direction: column;
 }
 
-.panel-grid-2 > .panel-frame .panel-content {
+.panel-grid-2>.panel-frame .panel-content {
   flex: 1;
 }
 
@@ -104,7 +103,7 @@
   height: auto !important;
 }
 
-.panel-grid-2 > .panel-frame.collapsed {
+.panel-grid-2>.panel-frame.collapsed {
   align-self: start;
 }
 
