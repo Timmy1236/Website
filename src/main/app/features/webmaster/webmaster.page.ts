@@ -112,7 +112,7 @@ const webmasterPage = {
           coverGallery([cover("games", "votv", "Voices of The Void"), cover("games", "minecraft", "Minecraft"), cover("games", "hytale", "Hytale"), cover("games", "terraria", "Terraria"), cover("games", "warframe", "Warframe"), cover("games", "roblox", "Roblox"), cover("games", "isaac", "The Binding of Isaac Rebrith"), cover("games", "hl2", "Half-Life 2"), cover("games", "tf2", "Team Fortress 2"), cover("games", "portal1", "Portal"), cover("games", "portal2", "Portal 2"), cover("games", "scp", "SCP"), cover("games", "gtav", "Grand Theft Auto V")], "A clickable cover art image for the game"),
 
           m("h2", getTranslation("main.webmaster.windows.interest.list.series")),
-          coverGallery([cover("series", "tres-acordes", "Tres Acordes"), cover("series", "smiling-friends", "Smiling Friends"), cover("series", "tadc", "The Amazing Digital Circus"), cover("series", "salad-fingers", "Salad Fingers"), cover("series", "madness-combat", "Madness Combat"), cover("series", "black-mirror", "Black Mirror")], "A clickable cover art image for the serie"),
+          coverGallery([cover("series", "tres-acordes", "Tres Acordes"), cover("series", "smiling-friends", "Smiling Friends"), cover("series", "tadc", "The Amazing Digital Circus"), cover("series", "salad-fingers", "Salad Fingers"), cover("series", "madness-combat", "Madness Combat"), cover("series", "black-mirror", "Black Mirror")], "A clickable cover art image for the series"),
 
           m("h2", getTranslation("main.webmaster.windows.interest.list.movies")),
           coverGallery([cover("movies", "hail-mary", "Project Hail Mary"), cover("movies", "interstellar", "Interstellar"), cover("movies", "chappie", "Chappie")], "A clickable cover art image for the movie")

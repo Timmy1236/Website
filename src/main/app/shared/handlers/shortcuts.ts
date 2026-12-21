@@ -2,7 +2,7 @@ import m from "mithril";
 import { handleAudioPause } from "../services/background-music";
 import { PAGES } from "../data/pages";
 
-export function initShorcuts() {
+export function initShortcuts() {
   window.addEventListener("keyup", (event) => {
     // No molestar si el CONTROL/ALT/META keys son pulsadas.
     if (event.ctrlKey || event.altKey || event.metaKey) return;

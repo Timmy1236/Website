@@ -5,7 +5,7 @@ import { onVisit } from "./shared/handlers/achievements-trigger.ts";
 import { initSettings } from "./shared/services/settings.ts";
 import { initTooltip } from "./shared/handlers/tooltip.ts";
 import { initToast } from "./shared/components/toast.ts";
-import { initShorcuts } from "./shared/handlers/shortcuts.ts";
+import { initShortcuts } from "./shared/handlers/shortcuts.ts";
 import { initBrowserEvents } from "./shared/services/browser-events.ts";
 
 import Layout from "./shared/components/layout.ts";
@@ -31,7 +31,7 @@ async function startApp() {
       initBrowserEvents(),
       initToast(),
       initTooltip(),
-      initShorcuts()
+      initShortcuts()
     ]);
 
     const root = document.getElementById("app");

@@ -1,4 +1,4 @@
-type type = "INFO" | "ERROR" | "ADVERTENCIA" | "DEBUG";
+type LogLevel = "INFO" | "ERROR" | "ADVERTENCIA" | "DEBUG";
 
 const BASE_STYLES = [
   "font-family: Verdana, sans-serif; padding: 2px 5px;",
@@ -6,7 +6,7 @@ const BASE_STYLES = [
   "font-family: Verdana, sans-serif; margin-top: 4px;"
 ];
 
-export function cLog(type: type, scriptName: string, text: string, errorObj?: unknown) {
+export function cLog(type: LogLevel, scriptName: string, text: string, errorObj?: unknown) {
   const STYLES = [...BASE_STYLES];
   switch (type) {
     case "INFO":
