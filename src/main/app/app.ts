@@ -34,19 +34,21 @@ async function startApp() {
       initShorcuts()
     ]);
 
-    cLog("INFO", "App", "Paso 3/3: Cargas finalizadas, montando rutas...");
     const root = document.getElementById("app");
     if (!root) throw new Error("No se encontró el elemento #app en el HTML.");
 
+    cLog("INFO", "App", "Paso 3/3: Cargas finalizadas, montando rutas...");
+    const page = (component: m.ComponentTypes) => ({ render: () => m(Layout, m(component)) });
+
     m.route(root, "/home", {
-      "/home": { render: () => m(Layout, m(Home)) },
-      "/webmaster": { render: () => m(Layout, m(Webmaster)) },
-      "/contact": { render: () => m(Layout, m(Contact)) },
-      "/projects": { render: () => m(Layout, m(Projects)) },
-      "/links": { render: () => m(Layout, m(Links)) },
-      "/achievements": { render: () => m(Layout, m(Achievements)) },
-      "/configuration": { render: () => m(Layout, m(Configuration)) },
-      "/:404": { render: () => m(Layout, m(Page404)) }
+      "/home": page(Home),
+      "/webmaster": page(Webmaster),
+      "/contact": page(Contact),
+      "/projects": page(Projects),
+      "/links": page(Links),
+      "/achievements": page(Achievements),
+      "/configuration": page(Configuration),
+      "/:404": page(Page404)
     });
 
     onVisit();
