@@ -3,7 +3,7 @@ name: Deploy Nekoweb
 on:
   push:
     tags:
-      - 'v*'
+      - "v*"
   workflow_dispatch:
 
 jobs:
@@ -21,7 +21,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
-          cache: 'pnpm'
+          cache: "pnpm"
 
       - name: Instalando Dependencias
         run: pnpm install --frozen-lockfile
@@ -30,9 +30,9 @@ jobs:
         run: pnpm build
 
       - name: Deploy en Nekoweb
-        uses: indiefellas/deploy2nekoweb@main
+        uses: Timmy1236/deploy2nekoweb@main
         with:
           nekoweb-api-key: ${{ secrets.NEKOWEB_API_KEY }}
-          nekoweb-domain: 'timmy.nekoweb.org'
-          nekoweb-username: 'timmy'
-          directory: 'public'
+          nekoweb-domain: "timmy.nekoweb.org"
+          nekoweb-username: "timmy"
+          directory: "public"
