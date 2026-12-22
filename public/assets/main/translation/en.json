@@ -85,7 +85,7 @@
           "content": {
             "likes": "Cool Sites",
             "myButton": "... Me",
-            "neighbors": "Neighbors",
+            "neighborsFollowers": "Vecinos + Seguidores",
             "notes": {
               "chantu": "The first person I met when I switched from GitHub Pages to nekoweb, so friendly!",
               "dimden": "It's dimden, the creator of nekoweb, duh.",
@@ -205,30 +205,30 @@
     "webmaster": {
       "windows": {
         "about-me": {
-          "description": "[i][opacity=50][url=/assets/main/videos/about-me/3-fun-things-about-yourself.mp4]¿Cómo hace la gente para presentarse ellos mismos sin sentirse raro?[/url][/opacity][/i] [br][/br] ¡Hey! Soy Timmy[opacity=50][u][i][tooltip=tooltip.pages.webmaster.aboutMe.numbersOrigin](1236)[/opacity][/tooltip][/i][/u], un chabón de 20 años que vive en [url=https://www.youtube.com/watch?v=c5CQgsFJm0c]Uruguay[/url]. [br][/br][br][/br] Simplemente soy otro [u][tooltip=tooltip.pages.webmaster.aboutMe.programmer]programador[/tooltip][/u] más del montón. Mis hobbys se basan en cualquier cosa que tenga que ver relacionado con la tecnología. Gaming, series, películas, modelado en 3D, desarrollo de videojuegos, cyberseguridad, homelabbing. Siempre estuve interesado en el [i]Arte[/i], dibujar y plasmar mi creatividad en algo físico, pero nunca se me dio la mano para todo ese tipos de cosas, así que me quede con la compu escribiendo letras hasta que algo mágico aparezca.",
+          "description": "[i][opacity=50][url=/assets/main/videos/about-me/3-fun-things-about-yourself.mp4]How do people introduce themselves without feeling weird?[/url][/opacity][/i] [br][/br] Hey! I'm Timmy[opacity=50][u] [i][tooltip=tooltip.pages.webmaster.aboutMe.numbersOrigin](1236)[/opacity][/tooltip][/i][/u], a 20-year-old guy who lives in [url=https://www.youtube.com/watch?v=c5CQgsFJm0c]Uruguay[/url]. [br][/br][br][/br] I’m just another [u][tooltip=tooltip.pages.webmaster.aboutMe.programmer]programmer[/tooltip][/u] among the crowd. My hobbies revolve around anything related to technology. Gaming, Tv shows, movies, 3D modeling, video game development, cybersecurity, and Diy projects. I’ve always been interested in [i]art[/i], drawing, and expressing my creativity through something physical, but I was never very good at those kinds of things, so I stuck with the computer, typing away until something magical comes along.",
           "title": "About Me"
         },
         "interest": {
           "games": {
-            "gtav": "Quieres el atraco con mas dinero de todos? Cayo perico. Quieres el atraco mas rompe pelotas? Cayo perico. Quieres el atraco con mas bugs de toda la historia? Cayo perico. Espero que GTA 6 no tenga un Cayo perico.",
-            "hl2": "Unas de las mejores sagas creada de toda Valve, aunque tristemente una cantidad de contenido muy corto, esperare a una tercera entrega! :D",
-            "hytale": "Mucha gente dice que es como un Minecraft, porque tiene ciertos aspectos de Minecraft, pero no es tan Minecraft porque le falta cosas de Minecraft, así que es un poco mas de Terraria, porque tiene ciertos aspectos de Terraria, pero no es tan Terraria porque le falta cosas de Terraria-",
-            "isaac": "Había 0 necesidad de hacer un cover tan durísimo como este. ¿El juego? También. Había 0 necesidad de hacerlo tan épico.",
-            "minecraft": "Estoy genuinamente hypeado por el Sift, no puedo seguir esperándolo. LO NECESITO.",
+            "gtav": "Want the heist with the most money of all? Cayo Perico. Want the most annoying heist? Cayo Perico. Want the heist with the most bugs in history? Cayo Perico. I hope GTA 6 doesn't have a Cayo Perico.",
+            "hl2": "One of the best series Valve has ever created, though sadly it has very little content. I'll be waiting for a third game! :D",
+            "hytale": "A lot of people say it's like Minecraft because it has certain aspects of Minecraft, but it's not quite Minecraft because it's missing some things from Minecraft, so it's a little more like Terraria because it has certain aspects of Terraria, but it's not quite Terraria because it's missing some things from Terraria-",
+            "isaac": "There was 0 need to make a cover as intense as this one. The game? Same thing. There was 0 need to make it so epic.",
+            "minecraft": "I'm genuinely hyped about Sift, I can't wait any longer. I NEED IT.",
             "portal1": "Tardas 20 minutos quieto mirando al puzzle como resolverlo...",
-            "portal2": "Tardas 20 minutos quieto mirando al puzzle como resolverlo... ¡Esta vez con un amigo!",
-            "roblox": "Es la única plataforma de toda la historia de entender como crear un motor de juego tan portable y a la vez súper programable que permite tener millones de juegos en uno solo con solo pedir ciertos archivos. Es la única plataforma que trata tan mierda a los usuarios. Ni como números en una gráfica, peor que eso.",
-            "scp": "Ignorando el hecho que el juego este hecho en un motor estúpidamente viejo y de nicho con varios errores y crashes fatales. Es el único juego que realmente me hace sentir el terror en mi cuerpo, sabiendo que cada zona que pasas puede haber una posibilidad que SCP-173 este ahí campeando en una esquina para matarte.",
-            "terraria": "Realmente me encanta que se basa mas en el combate que en el sandbox en si, pero no dejándolo tan de lado. Pero tristemente comenzar un mundo nuevo es horrorosamente tan lento :(",
-            "tf2": "Tengo mas de mil horas en este juego, y literalmente sigo jugando como la mierda. Es una relación complicada y toxica.",
-            "votv": "Simulador de estar en el escritorio una hora intentando agarrar una señal para que al final simplemente falle y tengas que hacerlo todo de nuevo. Me encanta este juego pero a veces puede tardar un buen rato que salte un evento que puede volverse aburrido o repetitivo.",
-            "warframe": "Recomendado 100%, uno de los mejores juegos y el mas F2P-Friendly que he conocido, tristemente a veces se va demasiado mucho en el loot que conseguir ciertos personajes o avanzar en la historia puede ser horrorosamente grindeable hasta el punto de quemarte, espero que DE sea capaz de mejorar algunos farmeos y modificar ciertas... Mecánicas, como esperar 3 DIAS crafteando un warframe."
+            "portal2": "You spend 20 minutes staring at a puzzle trying to figure it out... This time with a friend!",
+            "roblox": "It’s the only platform in history that has figured out how to create a game engine that’s both so portable and yet so highly programmable that it allows you to have millions of games in a single one just by requesting certain files. It’s the only platform that treats its users like shit. Not even like numbers on a graph. Worse than that.",
+            "scp": "Ignoring the fact that the game is built on an absurdly old and niche engine filled with bugs and fatal crashes, it's the only game that genuinely makes me feel scared. Every new area has a chance of SCP-173 camping around a corner waiting to kill you.",
+            "terraria": "I really love that it focuses more on combat than on the sandbox aspect itself, but without completely neglecting it. Unfortunately, though, starting a new world is horribly slow :(",
+            "tf2": "I've put in over a thousand hours into this game, and I'm still playing like crap. It's a complicated and toxic relationship.",
+            "votv": "It's like sitting at your desk for an hour trying to get a signal, only for it to fail in the end and have to start all over again. I love this game, but sometimes it can take a while for an event to trigger, which can get boring or repetitive.",
+            "warframe": "100% recommended. One of the best games and the most F2P-friendly one I've ever played. Sadly, sometimes it goes way overboard with loot, so getting certain characters or advancing through the story can be a grueling grind to the point of burnout. I hope DE can improve some of the farming and tweak certain… mechanics, like having to wait 3 DAYS to craft a Warframe."
           },
           "series": {
             "tres-acordes": "AHRE",
-            "smiling-friends": "Tarde tanto tiempo en actualizar mi pagina que en el momento que finalmente tuve tiempo para escribir algo relacionado con smiling friends, su cierre fue anunciado. cleveland_brown_crying_at_funeral.gif",
-            "tadc": "Estaba bien, personalmente me gusto mucho teniendo en cuenta que muchas personas no. Pero si tengo una espina con lo que mierda paso en el capitulo final y porque se sintio que intentaron terminarlo lo mas rápido posible, hubo un momento que me perdí demasiado cuando [SPOILER] se [SPOILER] y [SPOILER] entonces [SPOILER]. ¿Verdad?",
-            "salad-fingers": "En general, me gusta todas las creaciones de David Firth, quitando obviamente ciertas cosas que el mismo admitió que lo hizo por el simple hecho de ser un 'edgy'. Siempre me encanto lo tétrico que es salad fingers en general y el estilo de arte que tienen en algunos videos como Gice, Sock Six o Cream que esta hecho con fotos realistas pero animados en After Effects. En resumen, un puto genio.",
+            "smiling-friends": "It took me so long to update my page that by the time I finally had time to write something about Smiling Friends, its closure had already been announced. cleveland_brown_crying_at_funeral.gif",
+            "tadc": "It was good. I personally really liked it, even though a lot of people didn't. But I do have a bone to pick with what the hell happened in the final episode, and because it felt like they were trying to wrap it up as quickly as possible. There was a moment where I got totally lost when [SPOILER] [SPOILER] and [SPOILER], and then [SPOILER]. Right?",
+            "salad-fingers": "In general, I like all of David Firth’s creations, except, of course, for certain things that he himself admitted he did just to be “edgy.” I’ve always loved how eerie “Salad Fingers” is overall and the art style in some of his videos, like “Gice,” “Sock Six,” or “Cream,” which are made with realistic photos but animated in After Effects. In short, he’s a fucking genius.",
             "madness-combat": "",
             "black-mirror": ""
           },
@@ -287,7 +287,7 @@
       },
       "webmaster": {
         "status": {
-          "desc": "Debes de esperar 10 segundos",
+          "desc": "You need to wait 10 seconds",
           "title": "Stop."
         }
       }
@@ -307,8 +307,8 @@
       },
       "webmaster": {
         "aboutMe": {
-          "numbersOrigin": "Originalmente un numero capicua (123-6-321)",
-          "programmer": "Desarrollador de Software Full-Stack... NEEERD."
+          "numbersOrigin": "Originally a palindromic number (123-6-321)",
+          "programmer": "Full-Stack Software Developer... NEEERD."
         },
         "profile": {
           "status": "Click to find out if I am connected right now on Discord or not."
@@ -317,12 +317,12 @@
     }
   },
   "path": {
-    "achievements": "Logros",
-    "configuration": "Configuración",
-    "contact": "Contacto",
-    "home": "Inicio",
+    "achievements": "Achievements",
+    "configuration": "Configuration",
+    "contact": "Contact",
+    "home": "Home",
     "links": "Links",
-    "projects": "Proyectos",
+    "projects": "Projects",
     "webmaster": "Webmaster",
     "404": "404"
   }
