@@ -34,5 +34,5 @@ jobs:
         with:
           nekoweb-api-key: ${{ secrets.NEKOWEB_API_KEY }}
           nekoweb-domain: "timmy.nekoweb.org"
-          nekoweb-username: "timmy"
           directory: "public"
+          clean-install: "true"
