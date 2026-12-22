@@ -1,11 +1,11 @@
 .site-box {
   position: relative;
   overflow: hidden;
-  background: url("//timmy.nekoweb.org/assets/images/sitebox/bg.webp") center center / cover no-repeat;
+  background: url("//timmy.nekoweb.org/assets/main/images/sitebox/bg.webp") center center / cover no-repeat;
   border: 2px solid #000;
 }
 
-.site-box > a > .sitefeature {
+.site-box>a>.sitefeature {
   display: none;
 }
 
@@ -17,13 +17,13 @@
   width: 100px;
   height: 100px;
   filter: drop-shadow(0 0 3px rgba(0, 0, 0, 1));
-  background: url("//timmy.nekoweb.org/assets/images/sitebox/fg.webp") no-repeat;
+  background: url("//timmy.nekoweb.org/assets/main/images/sitebox/fg.webp") no-repeat;
   background-size: contain;
   z-index: 20;
   pointer-events: none;
 }
 
-.site-box > a {
+.site-box>a {
   position: absolute;
   top: 0;
   left: 0;
@@ -34,7 +34,7 @@
   z-index: 5;
 }
 
-.site-box > a > p {
+.site-box>a>p {
   position: absolute;
   left: 0;
   top: 158px;
@@ -49,12 +49,12 @@
   text-transform: lowercase;
 }
 
-.site-box:hover > a > p {
+.site-box:hover>a>p {
   color: #eddc59;
   text-shadow: 0 0 2px #eddc59;
 }
 
-.site-box > a > span {
+.site-box>a>span {
   display: none;
 }
 
