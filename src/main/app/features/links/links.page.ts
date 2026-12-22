@@ -22,7 +22,7 @@ const Others = {
       m(panel, {
         title: getTranslation("main.links.windows.button-wall.title"),
         content: [
-          m("h2", getTranslation("main.links.windows.button-wall.content.neighbors")),
+          m("h2", getTranslation("main.links.windows.button-wall.content.neighborsFollowers")),
           m(".website-buttons",
             neighborSites.map(site =>
               m("a", { href: site.url, onclick: (e: MouseEvent) => openSite(e, site) },
