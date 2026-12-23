@@ -19,5 +19,5 @@ export function setCurrentPath(path: m.Route) {
 
   document.title = `${title} - Timmy`;
   document.documentElement.lang = language;
-  changePageIcon(`/assets/main/images/icons/utils/${page?.icon}.png`);
+  changePageIcon(`/assets/main/images/icons/utils/${page?.icon}.webp`);
 }
