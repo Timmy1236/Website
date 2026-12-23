@@ -13,7 +13,7 @@ function navBtn(label: string, path: string, img: string | null) {
   const attrs: m.Attributes = { "data-sound-release": "buttonRelease", "data-sound-click": "buttonClick", "data-sound-hover": "buttonHover", onclick: () => _navigate(path), class: isActive ? "active" : "" };
 
   return m("button.button.button-sidebar", attrs, [
-    m("img", { src: img ? `/assets/main/images/icons/utils/${img}.png` : "/assets/main/images/icons/utils/no-icon.png", alt: "", width: "16px", height: "16px" }),
+    m("img", { src: img ? `/assets/main/images/icons/utils/${img}.webp` : "/assets/main/images/icons/utils/no-icon.webp", alt: "", width: "16px", height: "16px" }),
     m("span", getTranslation(label))
   ]);
 }
@@ -22,7 +22,7 @@ function extNavBtn(label: string, path: string, img: string | null) {
   const attrs: m.Attributes = { "data-sound-release": "buttonRelease", "data-sound-click": "buttonClick", "data-sound-hover": "buttonHover", href: path };
 
   return m("a.button.button-sidebar", attrs, [
-    m("img", { src: img ? `/assets/main/images/icons/utils/${img}.png` : "/assets/main/images/icons/utils/no-icon.png", alt: "", width: "16px", height: "16px" }),
+    m("img", { src: img ? `/assets/main/images/icons/utils/${img}.webp` : "/assets/main/images/icons/utils/no-icon.webp", alt: "", width: "16px", height: "16px" }),
     m("span", getTranslation(label))
   ]);
 }

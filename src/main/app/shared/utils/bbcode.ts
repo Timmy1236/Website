@@ -1,5 +1,5 @@
 const EMOJI_MAP: Record<string, string> = {
-  wave: "wave.gif"
+  wave: "wave.webp"
 };
 
 const HTML_ESCAPES: Record<string, string> = {

@@ -57,12 +57,12 @@
   --button-border: 2px rgb(0 0 0 / 40%) solid;
 
   /* Banner */
-  --banner-image: url("/assets/main/images/banners/votv.png");
+  --banner-image: url("/assets/main/images/banners/votv.webp");
   --banner-tint: #433f55;
 
   /* Mouse */
-  --normal-mouse-image: url("/assets/main/images/mouse/purple-normal.png");
-  --hover-mouse-image: url("/assets/main/images/mouse/purple-hover.png");
+  --normal-mouse-image: url("/assets/main/images/mouse/purple-normal.webp");
+  --hover-mouse-image: url("/assets/main/images/mouse/purple-hover.webp");
 
   /* Background */
   --bg-image: repeating-conic-gradient(var(--color-foreground) 0% 25%, var(--color-background) 0% 50%);
@@ -91,12 +91,12 @@
   --button-border: 2px rgb(0 0 0 / 40%) solid;
 
   /* Banner */
-  --banner-image: url("/assets/main/images/banners/votv.png");
+  --banner-image: url("/assets/main/images/banners/votv.webp");
   --banner-tint: #40916c;
 
   /* Mouse */
-  --normal-mouse-image: url("/assets/main/images/mouse/green-normal.png");
-  --hover-mouse-image: url("/assets/main/images/mouse/green-hover.png");
+  --normal-mouse-image: url("/assets/main/images/mouse/green-normal.webp");
+  --hover-mouse-image: url("/assets/main/images/mouse/green-hover.webp");
 
   /* Background */
   --bg-image: repeating-conic-gradient(var(--color-foreground) 0% 25%, var(--color-background) 0% 50%);
@@ -125,12 +125,12 @@
   --button-border: 2px rgb(0 0 0 / 40%) solid;
 
   /* Banner */
-  --banner-image: url("/assets/main/images/banners/votv.png");
+  --banner-image: url("/assets/main/images/banners/votv.webp");
   --banner-tint: #2c2c2c;
 
   /* Mouse */
-  --normal-mouse-image: url("/assets/main/images/mouse/nocolor-normal.png");
-  --hover-mouse-image: url("/assets/main/images/mouse/nocolor-hover.png");
+  --normal-mouse-image: url("/assets/main/images/mouse/nocolor-normal.webp");
+  --hover-mouse-image: url("/assets/main/images/mouse/nocolor-hover.webp");
 
   /* Background */
   --bg-image: repeating-conic-gradient(var(--color-foreground) 0% 25%, var(--color-background) 0% 50%);
@@ -207,10 +207,10 @@
   --banner-tint: transparent;
 
   /* Mouse */
-  --normal-mouse-image: url("/assets/main/images/mouse/nocolor-normal.png");
-  --hover-mouse-image: url("/assets/main/images/mouse/nocolor-hover.png");
+  --normal-mouse-image: url("/assets/main/images/mouse/nocolor-normal.webp");
+  --hover-mouse-image: url("/assets/main/images/mouse/nocolor-hover.webp");
 
   /* Background */
-  --bg-image: url("/assets/main/images/backgrounds/darkspace.png");
+  --bg-image: url("/assets/main/images/backgrounds/darkspace.webp");
   --bg-color: var(--color-background);
 }

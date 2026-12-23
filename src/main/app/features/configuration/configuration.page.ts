@@ -36,17 +36,17 @@ const themes = [
 const background = [
   {
     value: "none",
-    image: "/assets/main/images/pages/configuration/empty.png",
+    image: "/assets/main/images/pages/configuration/empty.webp",
     label: "main.settings.sub-windows.visual.content.background.options.empty"
   },
   {
     value: "css",
-    image: "/assets/main/images/pages/configuration/checkboard.png",
+    image: "/assets/main/images/pages/configuration/checkboard.webp",
     label: "main.settings.sub-windows.visual.content.background.options.checkboard"
   },
   {
     value: "webgl",
-    image: "/assets/main/images/pages/configuration/liquify.png",
+    image: "/assets/main/images/pages/configuration/liquify.webp",
     label: "main.settings.sub-windows.visual.content.background.options.liquify"
   }
 ];
@@ -59,7 +59,7 @@ const sidebar = [
   },
   {
     value: "right",
-    image: "/assets/main/images/pages/configuration/right.png",
+    image: "/assets/main/images/pages/configuration/right.webp",
     label: "main.settings.sub-windows.visual.content.sidebar.options.right"
   }
 ];
