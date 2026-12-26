@@ -8,6 +8,6 @@ back: /library/es/blog/index.html
 tags: ["blog", "micro"]
 ---
 
-... Solamente vine a avisar que el código fuente de mi sitio web se encuentra en un repositorio publico en GitHub, lo podes ver acá: [github.com/Timmy1236/Website](https://github.com/Timmy1236/Website/compare)... Era eso, ya esta. Gudbay!
+... Solamente vine a avisar que el código fuente de mi sitio web se encuentra en un repositorio publico en GitHub, lo podes ver acá: [github.com/Timmy1236/Website](https://github.com/Timmy1236/Website)... Era eso, ya esta. Gudbay!
 
 ![Cat alien jam emoji](/assets/library/images/blog/github/alien.gif)
