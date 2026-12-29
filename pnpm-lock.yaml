@@ -220,8 +220,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2(eslint@10.17.0(supports-color@11.0.0))
       html-minifier:
-        specifier: ^5.6.1
-        version: 5.6.1
+        specifier: ^5.6.2
+        version: 5.6.2
       stylelint:
         specifier: ^18.3.0
         version: 18.3.0
@@ -1281,8 +1281,8 @@ packages:
   hookified@2.2.0:
     resolution: {integrity: sha512-p/LgFzRN5FeoD3DLS6bkUapeye6E4SI6yJs6KetENd18S+FBthqYq2amJUWpt5z0EQwwHemidjY5OqJGEKm5uA==}
 
-  html-minifier@5.6.1:
-    resolution: {integrity: sha512-HtqTiOsCkw/4Lv8RbRhLi31xnzHai1mwAY3yQ6X4ZucL6CaLAMnphFeMGOVWvho9hkd7gWgNxRkGqJOA0+JmgQ==}
+  html-minifier@5.6.2:
+    resolution: {integrity: sha512-p0cSY8hp3Io2Y3srTsi9oFNlTO/ia7e50001nr/Z6lQxtGgtt4WZPFCkfZWf2manc17LvW927gagm7k/tOTzUw==}
     engines: {node: '>=22.13'}
     hasBin: true
     peerDependencies:
@@ -2951,7 +2951,7 @@ snapshots:
 
   hookified@2.2.0: {}
 
-  html-minifier@5.6.1:
+  html-minifier@5.6.2:
     dependencies:
       acorn: 8.19.2
       commander: 15.1.0
